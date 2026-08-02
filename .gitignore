@@ -24,3 +24,12 @@ npm-debug.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# python
+__pycache__/
+*.pyc
+
+# PDFs reais dos boletins — pesados (centenas de MB), sincronizados direto pro
+# servidor no deploy, não versionados aqui. Os metadados extraídos (nome,
+# tipo, unidade, vigência etc.) ficam em data/portarias/*.json, esses sim
+# versionados.
+/public/portarias/
