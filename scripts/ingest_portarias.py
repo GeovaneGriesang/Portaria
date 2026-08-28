@@ -152,6 +152,35 @@ BLOCO_NOMES_RE = re.compile(
 _PADRAO_CABECALHO_TABELA = fuzzy("nome") + r"[\s\S]{0,40}" + fuzzy("segmento") + r"[\s\S]{0,40}" + fuzzy("siape")
 CABECALHO_TABELA_RE = re.compile(_PADRAO_CABECALHO_TABELA, re.IGNORECASE)
 
+# Tabelas de gestor/fiscal de contrato (ex.: designacoes por Instrucao
+# Normativa SEGES/MPDG nº 5) usam a ordem INVERTIDA "Função Nome SIAPE Nº"
+# — cada linha e "Gestor do Contrato Fulano de Tal 1234567", funcao ANTES
+# do nome. extrair_nome_de_linha_tabela (que assume nome no inicio da
+# linha) sozinho nao da conta: sem esse cabecalho especifico pra saber que
+# e preciso descartar o prefixo de funcao primeiro, ele lia "Gestor",
+# "Contrato" etc. como se fossem palavras do nome.
+_PADRAO_CABECALHO_TABELA_FUNCAO = fuzzy("função") + r"[\s\S]{0,20}" + fuzzy("nome") + r"[\s\S]{0,20}" + fuzzy("siape")
+CABECALHO_TABELA_FUNCAO_RE = re.compile(_PADRAO_CABECALHO_TABELA_FUNCAO, re.IGNORECASE)
+
+PALAVRAS_FUNCAO_CONTRATO = {
+    "gestor", "gestora", "fiscal", "fiscais", "administrativo", "administrativa",
+    "tecnico", "tecnica", "setorial", "substituto", "substituta", "suplente",
+    "titular", "preposto", "do", "da", "de", "contrato",
+}
+
+
+def remover_prefixo_funcao(palavras: list[str]) -> list[str]:
+    """Descarta as palavras iniciais de uma linha "Função Nome SIAPE" que
+    descrevem o papel (ex.: "Gestor do Contrato -", "Fiscal Técnico –
+    Substituto"), devolvendo so a partir de onde o nome de verdade comeca."""
+    i = 0
+    while i < len(palavras):
+        limpa = remover_acentos(palavras[i]).lower().strip(",.;:-–")
+        if limpa and limpa not in PALAVRAS_FUNCAO_CONTRATO:
+            break
+        i += 1
+    return palavras[i:]
+
 # Gatilho de listas tabulares (ex.: "conforme segue:\nNOME DE PARA VIGENCIA\n
 # Fulano de Tal\nI IV 03/12/2020"), onde nao ha um substantivo-ancora do tipo
 # "servidor" antes de cada nome — sao vistos em portarias de progressao,
@@ -347,9 +376,20 @@ def extrair_nomes_tabela(corpo: str) -> list[tuple[str, str | None]]:
         return []
 
     inicio = gatilho.end()
-    cabecalho = CABECALHO_TABELA_RE.search(corpo, inicio, inicio + 300)
-    if cabecalho:
-        inicio = cabecalho.end()
+    # Janela generosa: a frase de abertura ate o cabecalho de verdade pode
+    # ser longa (ex.: preambulo de contrato citando orgao + empresa + CNPJ
+    # antes da tabela "Função Nome SIAPE Nº" chegar, ~320 caracteres).
+    cabecalho_nome = CABECALHO_TABELA_RE.search(corpo, inicio, inicio + 500)
+    cabecalho_funcao = CABECALHO_TABELA_FUNCAO_RE.search(corpo, inicio, inicio + 500)
+
+    # Quando os dois cabecalhos aparecem na janela (raro, mas o de funcao —
+    # menos generico — ganha em empate), usa o que vem primeiro no texto.
+    formato_funcao_primeiro = False
+    if cabecalho_funcao and (not cabecalho_nome or cabecalho_funcao.start() <= cabecalho_nome.start()):
+        inicio = cabecalho_funcao.end()
+        formato_funcao_primeiro = True
+    elif cabecalho_nome:
+        inicio = cabecalho_nome.end()
 
     linhas = mesclar_linhas_tabela_uma_coluna([l.strip() for l in corpo[inicio:].split("\n")])
     encontrados: list[tuple[str, str | None]] = []
@@ -362,7 +402,14 @@ def extrair_nomes_tabela(corpo: str) -> list[tuple[str, str | None]]:
         if eh_linha_cabecalho_tabela(linha) or eh_linha_apenas_codigo(linha) or RODAPE_VERIFICACAO_RE.search(linha):
             continue
 
-        resultado = extrair_nome_de_linha_tabela(linha)
+        linha_para_nome = linha
+        if formato_funcao_primeiro:
+            palavras_sem_funcao = remover_prefixo_funcao(linha.split())
+            if not palavras_sem_funcao:
+                continue
+            linha_para_nome = " ".join(palavras_sem_funcao)
+
+        resultado = extrair_nome_de_linha_tabela(linha_para_nome)
         if resultado is None:
             # Antes do primeiro nome valido, ainda pode ser so a continuacao
             # da frase que introduz a tabela (ex.: "...que,\nsob a

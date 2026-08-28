@@ -931,28 +931,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Giselle Schweickardt"
-      },
-      {
-        "nome": "Gestor do Contrato"
       },
       {
         "nome": "André Ruschel Assumpção"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Carolina Jantsch de Souza"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Marcelo Leivas Lucena"
@@ -1869,25 +1854,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, os servidores abaixo relacionados, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Gustavo Cardoso Born"
       },
       {
         "nome": "Angelo Marcos de Freitas Diogo"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Nogueira Barros"
       },
       {
         "nome": "Luis Fernando Locatelli dos Santos"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Pablo Caigaro Navarro"
@@ -2198,31 +2174,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Frederico Kleinschmitt Júnior"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Adriana Trein de Abreu e Silva"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Liziane da Luz Seben Scheffler"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Rafael Costa Silveira"
@@ -4831,25 +4789,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Clarissa Nogueira e Silva"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Erica Medeiros Duarte"
@@ -4875,25 +4821,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Clarissa Nogueira e Silva"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa da Cruz"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Jomar Puhl"
@@ -4940,19 +4874,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Clarissa Nogueira e Silva"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Rafael Costa da Cruz"
@@ -6271,7 +6196,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital 008/2026 - Câmpus Bagé (Matemática), a análise do “Curriculum Vitae” dos candid",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Aline Picoli Sonza",
+        "siape": "2756035"
+      },
+      {
+        "nome": "Thiago Troina Melendez",
+        "siape": "1782491"
+      },
+      {
+        "nome": "Alissandra Hampel",
+        "siape": "1812236"
+      },
+      {
+        "nome": "Alexandre Oliveira Silva",
+        "siape": "2266770"
       }
     ],
     "dataInicio": "2026-01-26",
@@ -6667,7 +6605,16 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital 007/2026 - Câmpus Bagé (Sociologia), a análise do “Curriculum Vitae” dos candi",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Lisandro Lucas de Lima Moura",
+        "siape": "1688510"
+      },
+      {
+        "nome": "Alissandra Hampel",
+        "siape": "1812236"
+      },
+      {
+        "nome": "Alexandre Oliveira Silva",
+        "siape": "2266770"
       }
     ],
     "dataInicio": "2026-01-27",
@@ -6812,7 +6759,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabe",
     "servidores": [
       {
-        "nome": "ESPECIALIZADOS LTDA., CNPJ"
+        "nome": "Victor Braz Iturriet"
+      },
+      {
+        "nome": "Camila Asso de Carvalho Gruppelli"
+      },
+      {
+        "nome": "Érica Medeiros Duarte"
+      },
+      {
+        "nome": "Luciano Luis de Azeredo"
+      },
+      {
+        "nome": "Rafael Costa Cruz"
       }
     ],
     "dataInicio": "2026-01-28",
@@ -6918,7 +6877,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "VN SOARES"
+        "nome": "Frederico Kleinschmitt Júnior"
+      },
+      {
+        "nome": "Adriana Trein de Abreu e Silva"
+      },
+      {
+        "nome": "Monica Nunes Neves"
+      },
+      {
+        "nome": "Marineiva Teresinha de Melo Manganeli"
       }
     ],
     "dataInicio": "2026-01-28",
@@ -7012,31 +6980,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Frederico Kleinschmitt Júnior"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Adriana Trein de Abreu e Silva"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Liziane da Luz Seben Scheffler"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Marlon Rocha da Cunha"
@@ -7059,25 +7009,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, os servidores, abaixo relacionados, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Adriana Trein de Abreu e Silva"
       },
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Frederico Kleinschmitt Júnior"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Lucimeri Petry Homrich"
@@ -7123,12 +7058,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital 015/2026 - Câmpus Santana do Livramento (Gestão e Negócios), a análise do “Cur",
     "servidores": [
-      {
-        "nome": "Professor Substituto do"
-      },
-      {
-        "nome": "Vitae” dos"
-      },
       {
         "nome": "Roseclair da Rocha Lacerda Barroso",
         "siape": "1925906"
@@ -7781,22 +7710,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Isadora dos Santos Belmonte"
@@ -7808,13 +7728,7 @@
         "nome": "Camila de Oliveira de Souza"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Nicole Grande Gamino"
@@ -7860,7 +7774,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital 198/2025 - Câmpus Pelotas (Engenharia Química), a análise do “Curriculum Vitae",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Luis Rafael Bonetto",
+        "siape": "1191775"
+      },
+      {
+        "nome": "Regis da Silva Pereira",
+        "siape": "2561192"
+      },
+      {
+        "nome": "Cristiane Cabral Johann",
+        "siape": "2506224"
+      },
+      {
+        "nome": "João Francisco de Castro Collares",
+        "siape": "274306"
       }
     ],
     "dataInicio": "2026-02-05",
@@ -7922,7 +7849,20 @@
     "ementa": "Designar o grupo abaixo relacionado para compor a Banca Examinadora responsável por efetuar, na seleção para professor substituto de edital 198/2025 - Câmpus Pelotas (Engenharia Química), a análise do “Curriculum Vitae”",
     "servidores": [
       {
-        "nome": "Engenharia Química"
+        "nome": "Luis Rafael Bonetto",
+        "siape": "1191775"
+      },
+      {
+        "nome": "Regis da Silva Pereira",
+        "siape": "2561192"
+      },
+      {
+        "nome": "Cristiane Cabral Johann",
+        "siape": "2506224"
+      },
+      {
+        "nome": "Joao Francisco de Castro Collares",
+        "siape": "274306"
       }
     ],
     "dataInicio": "2026-02-05",
@@ -7942,10 +7882,20 @@
     "ementa": "Designar o grupo abaixo relacionado para compor a Banca Examinadora responsável por efetuar, na seleção para professor substituto de edital 014/2026 - Câmpus Santana do Livramento (Educação Física), a análise do “Curri",
     "servidores": [
       {
-        "nome": "Vitae” dos"
+        "nome": "Tiago Wally Hartwig",
+        "siape": "2998301"
       },
       {
-        "nome": "Educação Física"
+        "nome": "Eduardo Tanuri Pascotini",
+        "siape": "3302678"
+      },
+      {
+        "nome": "Patrícia Soares Khairallah",
+        "siape": "2145640"
+      },
+      {
+        "nome": "Alissandra Hampel",
+        "siape": "1812236"
       }
     ],
     "dataInicio": "2026-02-05",
@@ -8688,7 +8638,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital 023/2026 - Câmpus Sapiranga (Produção Industrial), a análise do “Curriculum Vi",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Rafael Batista Zortea",
+        "siape": "2350917"
+      },
+      {
+        "nome": "Carlo Rossano Manica",
+        "siape": "3335885"
+      },
+      {
+        "nome": "Marja Leão Braccini",
+        "siape": "2144790"
+      },
+      {
+        "nome": "Gisele Lopes Heckler",
+        "siape": "2139989"
       }
     ],
     "dataInicio": "2026-02-09",
@@ -9346,28 +9309,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Camila de Oliveira de Souza"
@@ -9377,9 +9328,6 @@
       },
       {
         "nome": "Suélem do Sacramento Costa de Moraes"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Marco Aurelio Berardi Carvalho"
@@ -12156,34 +12104,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Clarissa Nogueira e Silva"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa Cruz"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Julio Korzekwa"
       },
       {
         "nome": "Eduardo Schmidt Fernandes dos Santos"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Graziela Costa Vieira de Oliveira"
@@ -12274,22 +12207,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
         "nome": "Clarissa Nogueira e Silva"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Érica Medeiros Duarte"
@@ -12299,9 +12223,6 @@
       },
       {
         "nome": "CÂMPUS GRAVATAÍ"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Giovana Canazaro Covolo"
@@ -12489,22 +12410,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Bruno Sousa Pugatsch"
       },
       {
         "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa da Cruz"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Taiser Tadeu Teixeira Barros"
@@ -12552,12 +12464,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para professor substituto de edital 026/2026 - Câmpus Charqueadas (Controle e Processos Industriais), a análise d",
     "servidores": [
-      {
-        "nome": "Vitae” dos"
-      },
-      {
-        "nome": "Controle e Processos Industriais"
-      },
       {
         "nome": "Leandro Camara Noronha",
         "siape": "2694463"
@@ -13243,28 +13149,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Giselle Schweickardt"
-      },
-      {
-        "nome": "Gestor do Contrato"
       },
       {
         "nome": "Andre Ruschel de Assumpcao"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Carolina Jantsch de Souza"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Cristiano Devitte"
@@ -13315,16 +13206,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Jônatas Rosa da Silva"
       },
       {
         "nome": "Bruno Ferreira da Silva"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Alice Bierhals Bausch"
@@ -13397,13 +13282,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Eduardo Schmidt Fernandes dos Santos"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Rosani Zachow"
@@ -13413,18 +13292,6 @@
       },
       {
         "nome": "Julio Korzekwa"
-      },
-      {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
-        "nome": "Fiscal Técnica"
-      },
-      {
-        "nome": "Fiscal Técnico"
       }
     ],
     "dataInicio": "2026-03-06",
@@ -13484,9 +13351,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para professor substituto de edital PROEN/DES 009/2026 - Câmpus Gravataí (Informação e Comunicação), a análise do",
     "servidores": [
-      {
-        "nome": "Informação e Comunicação"
-      },
       {
         "nome": "Michele Lermen",
         "siape": "1048346"
@@ -14426,7 +14290,31 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Educação, Ciência e Tecnologia Sul-rio-grandense e"
+        "nome": "Victor Braz Iturriet"
+      },
+      {
+        "nome": "Camila Asso de Carvalho Gruppelli"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "Câmpus Gravataí"
+      },
+      {
+        "nome": "Ademir Dorneles de Dorneles"
+      },
+      {
+        "nome": "Jan Motta de Mello"
+      },
+      {
+        "nome": "Câmpus Novo Hamburgo"
+      },
+      {
+        "nome": "Wagner Kolberg"
+      },
+      {
+        "nome": "Mauro Castro Martin"
       }
     ],
     "dataInicio": "2026-03-11",
@@ -14446,13 +14334,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Eduardo Schmidt Fernandes dos Santos"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Rosani Zachow"
@@ -14462,18 +14344,6 @@
       },
       {
         "nome": "Julio Korzekwa"
-      },
-      {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
-      },
-      {
-        "nome": "Fiscal Técnica"
-      },
-      {
-        "nome": "Fiscal Técnico"
       }
     ],
     "dataInicio": "2026-03-11",
@@ -14493,28 +14363,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Camila Asso de Carvalho Gruppelli"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Rafael Costa da Cruz"
       },
       {
         "nome": "Câmpus Gravataí"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "John Anderson Lopes da Costa"
@@ -14555,25 +14413,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa da Cruz"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Cassiano da Silva Souza"
@@ -15677,25 +15523,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Érica Medeiros Duarte"
@@ -15724,25 +15558,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Érica Medeiros Duarte"
@@ -16638,22 +16460,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Isadora dos Santos Belmonte"
@@ -16665,13 +16478,7 @@
         "nome": "Suélem do Sacramento Costa de Moraes"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Jessica Silveira Vitoria"
@@ -16877,16 +16684,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Jônatas Rosa da Silva"
       },
       {
         "nome": "Bruno Ferreira da Silva"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "David Bandeira da Cruz"
@@ -16912,28 +16713,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Camila de Oliveira de Souza"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -16943,9 +16732,6 @@
       },
       {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Jessica Silveira Vitoria"
@@ -17094,9 +16880,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para, sob a presidência da primeira, constituir a comissão responsável pela execução do projeto denominado Formação de Bacharéis e Tecnólogos, mediante os cursos superiores ou program",
     "servidores": [
-      {
-        "nome": "Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense, TED"
-      },
       {
         "nome": "Fabiola Mattos Pereira"
       },
@@ -17302,7 +17085,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "OPEN WORK SERVICE FACILITIES LTDA, CNPJ"
+        "nome": "Jônatas Rosa da Silva"
+      },
+      {
+        "nome": "Bruno Ferreira da Silva"
+      },
+      {
+        "nome": "Flávio Moraes Martins"
+      },
+      {
+        "nome": "Marcos Gabriel Nunes Schmalfuss"
+      },
+      {
+        "nome": "Vera Lucia Faulstich"
       }
     ],
     "dataInicio": "2026-03-20",
@@ -17342,7 +17137,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para Professor Substituto do Edital PROEN/DES 014/2026 - Câmpus Venâncio Aires (Controle e Processos Industriais),",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Gelson Luis Peter Correa",
+        "siape": "1826059"
+      },
+      {
+        "nome": "Dario da Rosa Cruz",
+        "siape": "1938775"
+      },
+      {
+        "nome": "Paula Deporte de Andrade",
+        "siape": "1225191"
+      },
+      {
+        "nome": "Josí Aparecida de Freitas",
+        "siape": "1901574"
       }
     ],
     "dataInicio": "2026-03-23",
@@ -17361,12 +17169,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para Professor Substituto do Edital PROEN/DES 015/2026 - Câmpus Venâncio Aires (Matemática), a análise do “Curricu",
     "servidores": [
-      {
-        "nome": "Professor Substituto do"
-      },
-      {
-        "nome": "Vitae” dos"
-      },
       {
         "nome": "Anderson Antonio de Araujo",
         "siape": "1955443"
@@ -17400,12 +17202,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para Professor Substituto do Edital PROEN/DES 016/2026 - Câmpus Venâncio Aires (Biologia), a análise do “Curriculu",
     "servidores": [
-      {
-        "nome": "Professor Substituto do"
-      },
-      {
-        "nome": "Vitae” dos"
-      },
       {
         "nome": "Cristian Oliveira da Conceição",
         "siape": "1466753"
@@ -17486,10 +17282,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense e"
+        "nome": "Georgina Leal Diniz"
       },
       {
-        "nome": "OPERAÇÕES TURÍSTICAS LTDA.,"
+        "nome": "Eva Jerusa Kaske Oliveira"
+      },
+      {
+        "nome": "Melissa Araújo da Silva"
+      },
+      {
+        "nome": "Debora Amengual Focques"
       }
     ],
     "dataInicio": "2026-03-23",
@@ -17575,7 +17377,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "INNOVATION SOLUÇÕES EM LIMPEZA E CONSERVAÇÃO LTDA, CNPJ"
+        "nome": "Giselle Schweickardt"
+      },
+      {
+        "nome": "Andre Ruschel de Assumpcao"
+      },
+      {
+        "nome": "Carolina Jantsch de Souza"
+      },
+      {
+        "nome": "Vanessa Fontoura Fischborn"
       }
     ],
     "dataInicio": "2026-03-23",
@@ -17658,28 +17469,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
         "nome": "Rogério Luiz Menegaz Rodrigues"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa da Cruz"
       },
       {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Luciana Alves Madruga"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "José Ricardo Nunes Alves"
@@ -17816,28 +17615,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "ClarissaNogueira e Silva"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Rafael Costa da Cruz"
       },
       {
         "nome": "Câmpus Gravataí"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Jan Motta de Mello"
@@ -17863,28 +17650,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas com ref",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Camila de Oliveira de Souza"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -17894,9 +17669,6 @@
       },
       {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Cristiane Cabral Johann"
@@ -18323,12 +18095,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para, sob a presidência da primeira, constituir comissão responsável pela revisão e atualização do Regulamento para o Auxilio Financeiro ao Pesquisador, visando à execução dos edit",
     "servidores": [
-      {
-        "nome": "Pró-reitoria de Ensino-PROEN, Pró-reitoria de Pesquisa, Inovação e Pós-graduação-PROPESP e Pró-reitoria de Extensão e"
-      },
-      {
-        "nome": "Cultura-PROEX do Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense:"
-      },
       {
         "nome": "Ana Paula Vaz Albano",
         "siape": "2028324"
@@ -18806,7 +18572,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital PROEN/DES 020/2026 - Câmpus Passo Fundo (Informação e Comunicação), a análise d",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Adriana Schleder",
+        "siape": "1847111"
+      },
+      {
+        "nome": "Rodrigo Regert",
+        "siape": "3323787"
+      },
+      {
+        "nome": "Josué Toebe",
+        "siape": "1758716"
+      },
+      {
+        "nome": "Vanessa Lago Machado",
+        "siape": "1948412"
       }
     ],
     "dataInicio": "2026-03-27",
@@ -19098,12 +18877,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para professor substituto do edital PROEN/DES n.",
     "servidores": [
-      {
-        "nome": "Provas de Desempenho dos"
-      },
-      {
-        "nome": "Atendimento Educacional Especializado"
-      },
       {
         "nome": "Maria Laura Brenner de Moraes",
         "siape": "1777351"
@@ -19671,7 +19444,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Tecnologia Sul-rio-grandense e"
+        "nome": "Victor Braz Iturriet"
+      },
+      {
+        "nome": "Rogério Luiz Menegaz Rodrigues"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "Jan Motta de Mello"
+      },
+      {
+        "nome": "Marco Antônio da Silva Vaz"
       }
     ],
     "dataInicio": "2026-03-31",
@@ -20340,22 +20125,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Camila de Oliveira de Souza"
@@ -20367,13 +20143,7 @@
         "nome": "Suélem do Sacramento Costa de Moraes"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Jessica Silveira Vitoria"
@@ -21014,7 +20784,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Aereotur Viagens e Operações, CNPJ"
+        "nome": "Bruna Seguenka"
+      },
+      {
+        "nome": "Rafael Nogueira Barros"
       }
     ],
     "dataInicio": "2026-04-06",
@@ -21505,34 +21278,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Érica Medeiros Duarte"
       },
       {
         "nome": "Rafael Costa da Cruz"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Maria Isabel Giusti Moreira"
@@ -21784,10 +21542,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para Professor Substituto de Edital PROEN/DES 023/2026 - Câmpus Sapucaia do Sul (Filosofia), a análise do “Curricu",
     "servidores": [
       {
-        "nome": "Professor Substituto de"
+        "nome": "Antonio Carlos de Madalena Genz",
+        "siape": "2248850"
       },
       {
-        "nome": "Vitae” dos"
+        "nome": "Evandro Carlos Godoy",
+        "siape": "1695191"
+      },
+      {
+        "nome": "Patrícia Pinto Wolffenbüttel",
+        "siape": "1998549"
+      },
+      {
+        "nome": "Patricia Thoma Eltz",
+        "siape": "1824449"
       }
     ],
     "dataInicio": "2026-04-07",
@@ -21851,7 +21619,12 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na seleção para Professor Substituto do Edital PROEN/DES 025/2026 - Câmpus Jaguarão (Sociologia), a análise do “Curriculum Vi",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Lauro Borges Junior",
+        "siape": "2936956"
+      },
+      {
+        "nome": "Alexandra Garcia Mascarenhas",
+        "siape": "2355991"
       }
     ],
     "dataInicio": "2026-04-07",
@@ -22042,25 +21815,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Georgina Leal Diniz"
       },
       {
         "nome": "Eva Jerusa Caske Oliveira"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Evandro Eckert"
       },
       {
         "nome": "Paulo Ricardo Silva de Bortoli"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Helio Luiz Neres Tassinari"
@@ -22211,28 +21975,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas com ref",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Suélem do Sacramento Costa de Moraes"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -22242,9 +21994,6 @@
       },
       {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Gledinilson Lessa dos Santos"
@@ -22270,10 +22019,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Norma8va SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada, para gerenciar, acompanhar e ﬁscalizar a execução e o adequado cumprimento das cláusulas estabele",
     "servidores": [
       {
-        "nome": "Lince Segurança"
+        "nome": "Georgina Leal Diniz"
       },
       {
-        "nome": "Patrimonial Ltda. CNPJ/MF"
+        "nome": "Eva Jerusa Caske Oliveira"
+      },
+      {
+        "nome": "Katherine Rios Soares"
+      },
+      {
+        "nome": "Helio Luiz Neres Tassinari"
       }
     ],
     "dataInicio": "2026-04-08",
@@ -22293,10 +22048,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabe",
     "servidores": [
       {
-        "nome": "Tecnologia Sul-rio-grandense e"
+        "nome": "Georgina Leal Diniz"
       },
       {
-        "nome": "Companhia Riograndense de Saneamento"
+        "nome": "Eva Jerusa Caske Oliveira"
+      },
+      {
+        "nome": "Helio Luiz Neres Tassinari"
+      },
+      {
+        "nome": "Evandro Eckert"
       }
     ],
     "dataInicio": "2026-04-08",
@@ -22433,25 +22194,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Érica Medeiros Duarte"
@@ -22460,19 +22209,7 @@
         "nome": "Rafael Costa da Cruz"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Leandro Marchionni"
-      },
-      {
-        "nome": "Eduardo Schmidt Fernandes dos Santos"
-      },
-      {
-        "nome": "Julio Korzekwa"
-      },
-      {
-        "nome": "Dimitri Alli Mahmud"
       }
     ],
     "dataInicio": "2026-04-09",
@@ -22492,19 +22229,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Camila Asso de Carvalho Gruppelli"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Rafael Costa da Cruz"
@@ -22527,31 +22255,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa da Cruz"
       },
       {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Luciana Alves Madruga"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "José Ricardo Nunes Alves"
@@ -22732,28 +22445,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas com ref",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Camila de Oliveira de Souza"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -22763,9 +22464,6 @@
       },
       {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Jessica Silveira Vitoria"
@@ -22794,7 +22492,22 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Companhia Estadual de Distribuição de Energia Elétrica"
+        "nome": "Victor Braz Iturriet"
+      },
+      {
+        "nome": "Clarissa Nogueira e Silva"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "CÃMPUS JAGUARÃO"
+      },
+      {
+        "nome": "Arides Silva Rodrigues"
+      },
+      {
+        "nome": "William Ferreira Anana"
       }
     ],
     "dataInicio": "2026-04-09",
@@ -23595,22 +23308,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Isadora dos Santos Belmonte"
@@ -23622,13 +23326,7 @@
         "nome": "Suélem do Sacramento Costa de Moraes"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Jessica Silveira Vitoria"
@@ -23941,9 +23639,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para, sob a presidência da primeira, constituir comissão responsável pela organização e desenvolvimento dos Processos de Seleção de Professor Formador e Tutor do Curso Superior de Tec",
     "servidores": [
-      {
-        "nome": "Pelotas-Visconde da Graça:"
-      },
       {
         "nome": "Elisa Bald Siqueira",
         "siape": "1617378"
@@ -24453,13 +24148,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Simone Magali Marinho Jardim"
@@ -24468,13 +24157,7 @@
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -24484,9 +24167,6 @@
       },
       {
         "nome": "Suélem do Sacramento Costa de Moraes"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Cintia Schaun de Barros"
@@ -24679,7 +24359,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "FALLCON SERVICE LTDA,"
+        "nome": "Jônatas Rosa da Silva"
       }
     ],
     "dataInicio": "2026-04-15",
@@ -24748,22 +24428,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Bruna Seguenka"
       },
       {
         "nome": "Camila Besold"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Erik Gonçalves Lima"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Adriana Schleder"
@@ -24886,16 +24557,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabele",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Bruna Seguenka"
       },
       {
         "nome": "Camila Besold"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Erik Gonçalves Lima"
@@ -24921,16 +24586,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Bruna Seguenka"
       },
       {
         "nome": "Camila Besold"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Erik Gonçalves Lima"
@@ -25300,13 +24959,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Simone Magali Marinho Jardim"
@@ -25315,13 +24968,7 @@
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Camila de Oliveira de Souza"
@@ -25333,16 +24980,10 @@
         "nome": "Suélem do Sacramento Costa de Moraes"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Juliano Silva Madeira"
       },
       {
         "nome": "Rodrigo Abrantes Antunes"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Silvie Janis Mossate Jobim"
@@ -25428,7 +25069,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital PROEN/DES 032/2026 - Câmpus Charqueadas (Química), a análise do “Curriculum Vi",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Fellipe Carvalho de Oliveira",
+        "siape": "1377433"
+      },
+      {
+        "nome": "Janessa Aline Zappe",
+        "siape": "1162884"
+      },
+      {
+        "nome": "Ana Paula da Costa Krumel",
+        "siape": "1889293"
+      },
+      {
+        "nome": "Iara Cecilia da Rosa Ribeiro",
+        "siape": "1778182"
       }
     ],
     "dataInicio": "2026-04-17",
@@ -25448,7 +25102,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital PROEN/DES 036/2026 - Câmpus Charqueadas (Pedagogia), a análise do “Curriculum V",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Vinícius Borba",
+        "siape": "1812253"
+      },
+      {
+        "nome": "Rodrigo Klassen",
+        "siape": "2870328"
+      },
+      {
+        "nome": "Ana Paula da Costa Krumel",
+        "siape": "1889293"
+      },
+      {
+        "nome": "Iara Cecilia da Rosa Ribeiro",
+        "siape": "1778182"
       }
     ],
     "dataInicio": "2026-04-17",
@@ -25811,19 +25478,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Frederico Kleinschmitt Júnior"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Adriana Trein de Abreu e Silva"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Liziane da Luz Seben Scheffler"
@@ -26097,16 +25755,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Luis Roberto da Silva Lampe"
       },
       {
         "nome": "Patrick Coelho Vieira"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Graziele Fagundes Rosales"
@@ -26327,12 +25979,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital PROEN/DES 041/2026 - Câmpus Sapucaia do Sul (Sociologia), a análise do “Curric",
     "servidores": [
-      {
-        "nome": "Professor Substituto do"
-      },
-      {
-        "nome": "Vitae” dos"
-      },
       {
         "nome": "João Gabriel Loures Tury",
         "siape": "1067915"
@@ -27757,7 +27403,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, os servidores abaixo relacionados, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas",
     "servidores": [
       {
-        "nome": "DE COMUNICAÇÃO, CNPJ"
+        "nome": "Rafael Diaz Remedi"
+      },
+      {
+        "nome": "Frederico Rabassa Linck"
+      },
+      {
+        "nome": "Marcelo Simborski Dorneles"
+      },
+      {
+        "nome": "Luis Felipe Costa Cunha"
       }
     ],
     "dataInicio": "2026-04-30",
@@ -28261,16 +27916,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Luis Roberto da Silva Lampe"
       },
       {
         "nome": "Patrick Coelho Vieira"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Graziele Fagundes Rosales"
@@ -29371,28 +29020,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas com ref",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Suélem do Sacramento Costa de Moraes"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -29404,13 +29041,7 @@
         "nome": "Isadora dos Santos Belmonte"
       },
       {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Edna Rosane Varzim Sedres Carvalho"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Renato de Souza Blank"
@@ -29491,13 +29122,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Marcia da Cunha Nogueira"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Bruno Ferreira da Silva"
@@ -29506,13 +29131,7 @@
         "nome": "Flávio Moraes Martins"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Marcos Gabriel Nunes Schmalfuss"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Vera Lucia Faulstich"
@@ -29535,40 +29154,22 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Marcia da Cunha Nogueira"
-      },
-      {
-        "nome": "Gestor do Contrato"
       },
       {
         "nome": "Jônatas Rosa da Silva"
       },
       {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Paula Rodrigues Bittencourt de Carvalho Leite"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Franco Alexandre Dariz"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Bruno Ferreira da Silva"
       },
       {
         "nome": "Flavio Moraes Martins"
-      },
-      {
-        "nome": "Fiscal Setorial"
       },
       {
         "nome": "Alice Bierhals Bausch"
@@ -29906,19 +29507,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupo abaixo relacionado, para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Marcia da Cunha Nogueira"
       },
       {
-        "nome": "Gestor Substituto do Contrato"
-      },
-      {
         "nome": "Jônatas Rosa da Silva"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Bruno Ferreira da Silva"
@@ -29927,13 +29519,7 @@
         "nome": "Flávio Moraes Martins"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Marcos Gabriel Nunes Schmalfuss"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Vera Lucia Faulstich"
@@ -30388,31 +29974,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionado para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Frederico Rabassa Linck"
       },
       {
         "nome": "Rafael Diaz Remedi"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Mauren Correa dos Santos Benites"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Victor Vinicius Silveira Esteve"
-      },
-      {
-        "nome": "Fiscal Técnico"
-      },
-      {
-        "nome": "Fiscal Técnica"
       }
     ],
     "dataInicio": "2026-05-11",
@@ -31743,7 +31314,25 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Corese Serviços Especializados Ltda"
+        "nome": "Victor Braz Iturriet"
+      },
+      {
+        "nome": "Rogerio Luiz Menegaz Rodrigues"
+      },
+      {
+        "nome": "Érica Medeiros Duarte"
+      },
+      {
+        "nome": "Luciano Luis de Azeredo"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "Mauro Castro Martin"
+      },
+      {
+        "nome": "Wagner Kolberg"
       }
     ],
     "dataInicio": "2026-05-15",
@@ -31861,12 +31450,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para, sob a presidência do primeiro, constituir comissão, referente ao Edital DETE Nº 05/2026, responsável pela Seleção do Coordenador do Curso de Especialização em Educação a Distânc",
     "servidores": [
-      {
-        "nome": "DETE Nº"
-      },
-      {
-        "nome": "Educação Profissional e Tecnológica"
-      },
       {
         "nome": "Alexsander Furtado Carneiro",
         "siape": "1857182"
@@ -32323,25 +31906,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Luciano Luis de Azeredo"
-      },
-      {
-        "nome": "Fiscal Administrativa"
       },
       {
         "nome": "Érica Medeiros Duarte"
@@ -32350,16 +31921,10 @@
         "nome": "Rafael Costa da Cruz"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "William Junior Sperb"
       },
       {
         "nome": "Bruno de Sousa Pugatsch"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Graziele de Almeida"
@@ -32382,9 +31947,6 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
       },
       {
@@ -32394,13 +31956,7 @@
         "nome": "Rafael Costa da Cruz"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Everton Reckziegel"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Veranice Dalmoro"
@@ -33669,7 +33225,40 @@
     "ementa": "Designar a equipe abaixo relacionada para, sob a presidência do primeiro, constituir a Comissão de Estudos e Análise da Matriz Orçamentária do IFSul - Câmpus Venâncio Aires, baseados na análise da Plataforma Nilo Peçanha",
     "servidores": [
       {
-        "nome": "Análise da Matriz Orçamentária do IFSul"
+        "nome": "Geovane Griesang",
+        "siape": "2209582"
+      },
+      {
+        "nome": "Kalien Alves Klimeck",
+        "siape": "1261121"
+      },
+      {
+        "nome": "Angelita da Rosa",
+        "siape": "1826027"
+      },
+      {
+        "nome": "Everton da Silva Felix",
+        "siape": "1818461"
+      },
+      {
+        "nome": "Carolina Jantsch de Souza",
+        "siape": "2034250"
+      },
+      {
+        "nome": "Fernanda Machado",
+        "siape": "1874159"
+      },
+      {
+        "nome": "Juliano Rafael Petersen",
+        "siape": "2115159"
+      },
+      {
+        "nome": "Daiana Schons",
+        "siape": "1825765"
+      },
+      {
+        "nome": "Fernanda Schwinden Dallamico Kirst",
+        "siape": "2267693"
       }
     ],
     "dataInicio": "2026-05-21",
@@ -35025,28 +34614,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas com ref",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
       },
       {
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Simone Magali Marinho Jardim"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Camila de Oliveira de Souza"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -35056,9 +34633,6 @@
       },
       {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Deise Juniara Rosa"
@@ -35085,7 +34659,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Tecnologia Sul-rio-grandense"
+        "nome": "Victor Braz Iturriet"
+      },
+      {
+        "nome": "Camila Asso de Carvalho Gruppelli"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "Leonardo Olsen de Campos Silva"
+      },
+      {
+        "nome": "Paulo Henrique Asconavieta da Silva"
       }
     ],
     "dataInicio": "2026-05-26",
@@ -35223,13 +34809,7 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Renato Emílio da Silveira Taddei"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Simone Magali Marinho Jardim"
@@ -35238,13 +34818,7 @@
         "nome": "Juliano Lisboa Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Suélem do Sacramento Costa de Moraes"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Thiago Kazuhira Hayasaka Ramos"
@@ -35254,9 +34828,6 @@
       },
       {
         "nome": "Isadora dos Santos Belmonte"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Juliano Silva Madeira"
@@ -35455,7 +35026,20 @@
     "ementa": "Designar a equipe abaixo relacionada para compor a Banca Examinadora responsável por efetuar, na Seleção para Professor Substituto do Edital PROEN/DES 037/2026 - Câmpus Camaquã (Química), a análise do “Curriculum Vitae”",
     "servidores": [
       {
-        "nome": "Professor Substituto do"
+        "nome": "Margarete Hirdes Antunes",
+        "siape": "1811501"
+      },
+      {
+        "nome": "Cristiano Centeno Specht",
+        "siape": "2075092"
+      },
+      {
+        "nome": "Solange Araujo Dias Lopes",
+        "siape": "2099518"
+      },
+      {
+        "nome": "Viviane Dalmoro",
+        "siape": "2395300"
       }
     ],
     "dataInicio": "2026-05-27",
@@ -35878,25 +35462,13 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Victor Braz Iturriet"
-      },
-      {
-        "nome": "Gestora do Contrato"
       },
       {
         "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Rafael Costa da Cruz"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Tássia Gonçalves Aires"
@@ -36647,7 +36219,19 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "AEREOTUR Viagens e Operações Turísticas Ltda"
+        "nome": "Giselle Schweickardt"
+      },
+      {
+        "nome": "Andre Ruschel de Assumpcao"
+      },
+      {
+        "nome": "Carolina Jantsch de Souza"
+      },
+      {
+        "nome": "Vanessa Fontoura Fischborn"
+      },
+      {
+        "nome": "Juliano Rafael Petersen"
       }
     ],
     "dataInicio": "2026-06-03",
@@ -36938,16 +36522,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Erik Gonçalves Lima"
       },
       {
         "nome": "Rafael Nogueira Barros"
-      },
-      {
-        "nome": "Fiscal Técnica"
       },
       {
         "nome": "Ciana Minuzzi Gaike Biulchi"
@@ -37434,19 +37012,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Jônatas Rosa da Silva"
       },
       {
-        "nome": "Gestora do Contrato"
-      },
-      {
         "nome": "Márcia da Cunha Nogueira"
-      },
-      {
-        "nome": "Fiscal Administrativo"
       },
       {
         "nome": "Bruno Ferreira da Silva"
@@ -37455,19 +37024,10 @@
         "nome": "Flávio Moraes Martins"
       },
       {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Paula Rodrigues Bittencourt de Carvalho Leite"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
         "nome": "Jader Ribeiro Pinto"
-      },
-      {
-        "nome": "Fiscal Setorial"
       },
       {
         "nome": "Angelita Hentges"
@@ -39437,12 +38997,6 @@
     ],
     "ementa": "Designar a equipe abaixo relacionada para, sob a presidência da primeira, constituir comissão responsável pela Avaliação Curricular do Edital FAIFSul Nº 50/2026, referente ao processo seletivo para contratação de bolsist",
     "servidores": [
-      {
-        "nome": "Avaliação Curricular do"
-      },
-      {
-        "nome": "de Design Instrucional, Design Gráfico e Digital e Desenvolvedor Web e Suporte de AVA:"
-      },
       {
         "nome": "Rosélia Souza de Oliveira",
         "siape": "2905041"
@@ -41420,10 +40974,16 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Tecnologia Sul-rio-grandense e"
+        "nome": "Georgina Leal Diniz"
       },
       {
-        "nome": "Companhia Estadual de Distribuição de Energia Elétrica CEEE-D CNPJ"
+        "nome": "Eva Jerusa Caske Oliveira"
+      },
+      {
+        "nome": "Helio Luiz Neres Tassinari"
+      },
+      {
+        "nome": "Evandro Eckert"
       }
     ],
     "dataInicio": "2026-06-25",
@@ -41464,16 +41024,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Bruno Ferreira da Silva"
       },
       {
         "nome": "Jônatas Rosa da Silva"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "David Bandeira da Cruz"
@@ -42187,16 +41741,10 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Flávio Moraes Martins"
       },
       {
         "nome": "Jônatas Rosa da Silva"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Marcos Antônio de Arrial"
@@ -42475,40 +42023,22 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
         "nome": "Bruno Ferreira da Silva"
       },
       {
         "nome": "Jônatas Rosa da Silva"
       },
       {
-        "nome": "Fiscal Técnica"
-      },
-      {
         "nome": "Paula Rodrigues Bittencourt de Carvalho Leite"
-      },
-      {
-        "nome": "Fiscal Técnico"
       },
       {
         "nome": "Franco Alexandre Dariz"
       },
       {
-        "nome": "Fiscal Administrativa"
-      },
-      {
         "nome": "Marcia da Cunha Nogueira"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
         "nome": "Flavio Moraes Martins"
-      },
-      {
-        "nome": "Fiscal Setorial"
       },
       {
         "nome": "Alice Bierhals Bausch"
@@ -42624,10 +42154,22 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Educação, Ciência e Tecnologia Sul-rio-grandense e"
+        "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Copiadoras Astoria Ltda"
+        "nome": "Camila Asso de Carvalho Gruppelli"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "Everton Reckziegel"
+      },
+      {
+        "nome": "Veranice Dalmoro"
+      },
+      {
+        "nome": "Rafaél Igor Fritz"
       }
     ],
     "dataInicio": "2026-06-30",
@@ -42668,13 +42210,25 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Educação, Ciência e Tecnologia Sul-rio-grandense"
+        "nome": "Victor Braz Iturriet"
       },
       {
-        "nome": "Fundação Ênnio de Jesus Pinheiro"
+        "nome": "Camila Asso de Carvalho Gruppelli"
       },
       {
-        "nome": "Amaral de Apoio"
+        "nome": "Rogerio Luiz Menegaz Rodrigues"
+      },
+      {
+        "nome": "Rafael Costa da Cruz"
+      },
+      {
+        "nome": "Gisele Reis Vieira da Silva"
+      },
+      {
+        "nome": "Gabriel Silveira de Coimbra"
+      },
+      {
+        "nome": "Maria Cecília Pereira Isaacsson"
       }
     ],
     "dataInicio": "2026-06-30",
@@ -43156,34 +42710,40 @@
     "ementa": "Designar, conforme disciplinado na Instrução Norma;va SEGES/MPDG nº 5, de 25 de maio de2017, a equipe abaixo relacionada para gerenciar, acompanhar e ﬁscalizar a execução e o adequadocumprimento das cláusulas estabelecid",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestor do Contrato Renato Emílio da Silveira Taddei",
+        "nome": "Renato Emílio da Silveira Taddei",
         "siape": "1755925"
       },
       {
-        "nome": "Gestor do Contrato"
+        "nome": "Juliano Lisboa Gruppelli",
+        "siape": "1532682"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Simone Magali Marinho Jardim",
+        "siape": "2146260"
       },
       {
-        "nome": "Fiscal Administrativa Isadora dos Santos Belmonte",
+        "nome": "Isadora dos Santos Belmonte",
         "siape": "3407736"
       },
       {
-        "nome": "Fiscal Administrativa"
+        "nome": "Suélem do Sacramento Costa de Moraes",
+        "siape": "1569406"
       },
       {
-        "nome": "Fiscal Administrativo"
+        "nome": "Camila de Oliveira de Souza",
+        "siape": "1901432"
       },
       {
-        "nome": "Fiscal Técnica Nicole Grande Gamino",
+        "nome": "Thiago Kazuhira Hayasaka Ramos",
+        "siape": "3251011"
+      },
+      {
+        "nome": "Nicole Grande Gamino",
         "siape": "1896741"
       },
       {
-        "nome": "Fiscal Técnica"
+        "nome": "Vivian Irigoite Pereira",
+        "siape": "2387069"
       }
     ],
     "dataInicio": "2026-07-01",
@@ -43783,34 +43343,40 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, o grupoabaixo relacionado para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulasestabeleci",
     "servidores": [
       {
-        "nome": "FUNÇÃO NOME"
-      },
-      {
-        "nome": "Gestor do Contrato Renato Emílio da Silveira Taddei",
+        "nome": "Renato Emílio da Silveira Taddei",
         "siape": "1884379"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Simone Magali Marinho Jardim",
+        "siape": "2146260"
       },
       {
-        "nome": "Gestor do Contrato"
+        "nome": "Juliano Lisboa Gruppelli",
+        "siape": "1532682"
       },
       {
-        "nome": "Fiscal Administrativa Suélem do Sacramento Costa de Moraes",
+        "nome": "Suélem do Sacramento Costa de Moraes",
         "siape": "1569406"
       },
       {
-        "nome": "Fiscal Administrativo"
+        "nome": "Thiago Kazuhira Hayasaka Ramos",
+        "siape": "3251011"
       },
       {
-        "nome": "Fiscal Administrativa"
+        "nome": "Camila de Oliveira de Souza",
+        "siape": "1901432"
       },
       {
-        "nome": "Fiscal Técnico Geraldo Souza Moraes",
+        "nome": "Isadora dos Santos Belmonte",
+        "siape": "3407736"
+      },
+      {
+        "nome": "Geraldo Souza Moraes",
         "siape": "1101422"
       },
       {
-        "nome": "Fiscal Técnico"
+        "nome": "Gledinilson Lessa dos Santos",
+        "siape": "1810323"
       }
     ],
     "dataInicio": "2026-07-03",
@@ -45649,28 +45215,24 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequadocumprimento das cláusulas estabelec",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestor do Contrato Victor Braz Iturriet",
+        "nome": "Victor Braz Iturriet",
         "siape": "3132438"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Camila Asso de Carvalho Gruppelli",
+        "siape": "2044910"
       },
       {
-        "nome": "Fiscal Administrativo Victor Braz Iturriet",
-        "siape": "3132438"
+        "nome": "Rafael Costa da Cruz",
+        "siape": "2110902"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Técnico Jair Jonko Araujo",
+        "nome": "Jair Jonko Araujo",
         "siape": "274599"
       },
       {
-        "nome": "Fiscal Técnica"
+        "nome": "Alexandra Domingues",
+        "siape": "1330518"
       }
     ],
     "dataInicio": "2026-07-09",
@@ -46712,28 +46274,20 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequadocumprimento das cláusulas estabelec",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestora do Contrato Carolina Coradini de Souza",
+        "nome": "Carolina Coradini de Souza",
         "siape": "2846894"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Jozeline Böck",
+        "siape": "1812261"
       },
       {
-        "nome": "Fiscal Administrativo Gabriel de Andrade Dias",
+        "nome": "Gabriel de Andrade Dias",
         "siape": "1988347"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Técnico Israel Lemos dos Santos",
+        "nome": "Israel Lemos dos Santos",
         "siape": "2139312"
-      },
-      {
-        "nome": "Fiscal Técnico"
       }
     ],
     "dataInicio": "2026-07-16",
@@ -46753,28 +46307,20 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequadocumprimento das cláusulas estabelec",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestora do Contrato Carolina Coradini de Souza",
+        "nome": "Carolina Coradini de Souza",
         "siape": "2846894"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Jozeline Böck",
+        "siape": "1812261"
       },
       {
-        "nome": "Fiscal Administrativa Susiane Londero Sapper Munhós",
+        "nome": "Susiane Londero Sapper Munhós",
         "siape": "1790209"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Técnico Israel Lemos dos Santos",
+        "nome": "Israel Lemos dos Santos",
         "siape": "2139312"
-      },
-      {
-        "nome": "Fiscal Técnica"
       }
     ],
     "dataInicio": "2026-07-16",
@@ -46794,21 +46340,20 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequadocumprimento das cláusulas estabelec",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestora do Contrato Carolina Coradini de Souza",
+        "nome": "Carolina Coradini de Souza",
         "siape": "2846894"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Jozeline Böck",
+        "siape": "1812261"
       },
       {
-        "nome": "Fiscal Técnico Israel Lemos dos Santos",
+        "nome": "Israel Lemos dos Santos",
         "siape": "2139312"
       },
       {
-        "nome": "Fiscal Técnica"
+        "nome": "Emilena Teixeira Munhoz-",
+        "siape": "1937087"
       }
     ],
     "dataInicio": "2026-07-16",
@@ -47675,28 +47220,24 @@
     "ementa": "Designar, conforme disciplinado na Instrução Norma;va SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestora do Contrato Carolina Coradini de Souza",
+        "nome": "Carolina Coradini de Souza",
         "siape": "2846894"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Jozeline Böck",
+        "siape": "1812261"
       },
       {
-        "nome": "Fiscal Técnico Vinícius Santos Dias",
+        "nome": "Vinícius Santos Dias",
         "siape": "3118383"
       },
       {
-        "nome": "Fiscal Técnico"
-      },
-      {
-        "nome": "Fiscal Administrativo Gabriel de Andrade Dias",
+        "nome": "Gabriel de Andrade Dias",
         "siape": "1988347"
       },
       {
-        "nome": "Fiscal Administrativo"
+        "nome": "Vinícius Dias Santos",
+        "siape": "3118383"
       }
     ],
     "dataInicio": "2026-07-17",
@@ -48236,21 +47777,20 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG n.",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestor do Contrato Bruno Ferreira da Silva",
+        "nome": "Bruno Ferreira da Silva",
         "siape": "3128757"
       },
       {
-        "nome": "Gestor do Contrato"
+        "nome": "Jônatas Rosa da Silva",
+        "siape": "1087847"
       },
       {
-        "nome": "Fiscal Técnico Marcos Antônio de Arrial",
+        "nome": "Marcos Antônio de Arrial",
         "siape": "1870090"
       },
       {
-        "nome": "Fiscal Técnico"
+        "nome": "Rodrigo Rickes Bartz",
+        "siape": "2140474"
       }
     ],
     "dataInicio": "2026-07-20",
@@ -49478,28 +49018,28 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequadocumprimento das cláusulas estabelec",
     "servidores": [
       {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestora do Contrato Giselle Schweickardt",
+        "nome": "Giselle Schweickardt",
         "siape": "1903860"
       },
       {
-        "nome": "Gestor do Contrato"
-      },
-      {
-        "nome": "Fiscal Administrativo Andre Ruschel de Assumpção",
+        "nome": "Andre Ruschel de Assumpção",
         "siape": "1883426"
       },
       {
-        "nome": "Fiscal Administrativa"
+        "nome": "Carolina Jantsch de Souza",
+        "siape": "2034250"
       },
       {
-        "nome": "Fiscal Técnico Tharso de Bittencourt Borges",
+        "nome": "Tharso de Bittencourt Borges",
         "siape": "1889548"
       },
       {
-        "nome": "Fiscal Técnico"
+        "nome": "Marcus Vinicius Marques de Vasconcelos",
+        "siape": "1997590"
+      },
+      {
+        "nome": "Pedro Henrique Rovani",
+        "siape": "1216291"
       }
     ],
     "dataInicio": "2026-07-24",
@@ -49764,31 +49304,24 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Educação, Ciência e Tecnologia Sul-rio-grandense e"
-      },
-      {
-        "nome": "Função Nome"
-      },
-      {
-        "nome": "Gestor do Contrato Victor Braz Iturriet",
+        "nome": "Victor Braz Iturriet",
         "siape": "3132438"
       },
       {
-        "nome": "Gestora do Contrato"
+        "nome": "Clarissa Nogueira e Silva",
+        "siape": "1067800"
       },
       {
-        "nome": "Fiscal Administrativo Rafael Costa da Cruz",
+        "nome": "Rafael Costa da Cruz",
         "siape": "2110902"
       },
       {
-        "nome": "Fiscal Administrativo"
-      },
-      {
-        "nome": "Fiscal Técnico Jomar Puhl",
+        "nome": "Jomar Puhl",
         "siape": "3296894"
       },
       {
-        "nome": "Fiscal Técnico"
+        "nome": "Dirceu Borges Valente",
+        "siape": "1552541"
       }
     ],
     "dataInicio": "2026-07-27",
@@ -49850,7 +49383,32 @@
     "ementa": "Designar, conforme disciplinado na Instrução Normativa SEGES/MPDG nº 5, de 25 de maio de 2017, a equipe abaixo relacionada para gerenciar, acompanhar e fiscalizar a execução e o adequado cumprimento das cláusulas estabel",
     "servidores": [
       {
-        "nome": "Educação, Ciência e Tecnologia Sul-rio-grandense e"
+        "nome": "Victor Braz Iturriet",
+        "siape": "3132438"
+      },
+      {
+        "nome": "Rogério Luiz Menegaz Rodrigues",
+        "siape": "3129139"
+      },
+      {
+        "nome": "Érica Medeiros Duarte",
+        "siape": "2998581"
+      },
+      {
+        "nome": "Luciano Luis de Azeredo",
+        "siape": "1044466"
+      },
+      {
+        "nome": "Rafael Costa da Cruz",
+        "siape": "2110902"
+      },
+      {
+        "nome": "Alexandre Marcelo Strelow",
+        "siape": "1035779"
+      },
+      {
+        "nome": "Ana Luiza Wickboldt Schneider",
+        "siape": "1583133"
       }
     ],
     "dataInicio": "2026-07-27",

@@ -5,10 +5,16 @@ interface DashboardStatsProps {
   estatisticas: Estatisticas;
 }
 
-function StatTile({ label, valor }: { label: string; valor: number }) {
+const CORES_STAT_TILE = {
+  verde: "text-if-green",
+  azul: "text-blue-600 dark:text-blue-400",
+  vermelho: "text-red-600 dark:text-red-400",
+} as const;
+
+function StatTile({ label, valor, cor }: { label: string; valor: number; cor: keyof typeof CORES_STAT_TILE }) {
   return (
     <div className="flex flex-col gap-1 rounded-lg border border-neutral-200 bg-white p-4 dark:border-neutral-800 dark:bg-neutral-900">
-      <span className="text-2xl font-semibold tabular-nums text-neutral-900 dark:text-neutral-100">{valor}</span>
+      <span className={`text-2xl font-semibold tabular-nums ${CORES_STAT_TILE[cor]}`}>{valor}</span>
       <span className="text-xs text-neutral-500 dark:text-neutral-400">{label}</span>
     </div>
   );
@@ -47,9 +53,9 @@ export function DashboardStats({ estatisticas }: DashboardStatsProps) {
   return (
     <section className="flex flex-col gap-4">
       <div className="grid grid-cols-3 gap-3">
-        <StatTile label="Portarias encontradas" valor={estatisticas.total} />
-        <StatTile label="Ativas" valor={estatisticas.ativas} />
-        <StatTile label="Expiradas" valor={estatisticas.expiradas} />
+        <StatTile label="Portarias encontradas" valor={estatisticas.total} cor="verde" />
+        <StatTile label="Ativas" valor={estatisticas.ativas} cor="azul" />
+        <StatTile label="Expiradas" valor={estatisticas.expiradas} cor="vermelho" />
       </div>
       <details className="group rounded-lg border border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-900">
         <summary className="cursor-pointer select-none list-none px-4 py-3 text-sm font-medium text-neutral-700 marker:content-none dark:text-neutral-300">

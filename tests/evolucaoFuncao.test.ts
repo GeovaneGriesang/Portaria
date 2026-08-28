@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { construirSequencias, identificarPortariasDoServidor } from "@/lib/evolucaoFuncao";
+import { construirCadeiaPortaria, construirSequencias, identificarPortariasDoServidor } from "@/lib/evolucaoFuncao";
 import { calcularDuracao } from "@/lib/status";
 import type { Portaria } from "@/lib/types";
 
@@ -202,5 +202,41 @@ describe("construirSequencias", () => {
     const [sequencia] = construirSequencias(portarias);
     expect(sequencia!.entradas[0]).toMatchObject({ fim: undefined, emAndamento: true });
     expect(sequencia!.periodoTotal.fim).toBeUndefined();
+  });
+});
+
+describe("construirCadeiaPortaria", () => {
+  it("monta a cadeia completa a partir de referências explícitas de revogação, em qualquer ponto da cadeia", () => {
+    const portarias = [
+      portaria({ id: "p1", numero: "1842/2021", dataInicio: "2021-09-16", revoga: [] }),
+      portaria({ id: "p2", numero: "2279/2022", dataInicio: "2022-09-13", revoga: ["1842/2021"] }),
+      portaria({ id: "p3", numero: "3052/2022", dataInicio: "2022-12-13", revoga: ["2279/2022"] }),
+    ];
+
+    for (const numeroAlvo of ["1842/2021", "2279/2022", "3052/2022"]) {
+      const cadeia = construirCadeiaPortaria(portarias, numeroAlvo);
+      expect(cadeia?.entradas.map((e) => e.portaria.numero)).toEqual(["1842/2021", "2279/2022", "3052/2022"]);
+      expect(cadeia?.entradas[0]).toMatchObject({ fim: "2022-09-13" });
+      expect(cadeia?.entradas[1]).toMatchObject({ fim: "2022-12-13" });
+      expect(cadeia?.entradas[2]).toMatchObject({ emAndamento: true });
+    }
+  });
+
+  it("devolve null quando o número não existe", () => {
+    expect(construirCadeiaPortaria([portaria({ numero: "0001/2021" })], "9999/2021")).toBeNull();
+  });
+
+  it("portaria isolada (sem revogar nem ser revogada) vira uma cadeia de 1 entrada", () => {
+    const cadeia = construirCadeiaPortaria([portaria({ numero: "0001/2021" })], "0001/2021");
+    expect(cadeia?.entradas).toHaveLength(1);
+  });
+
+  it("não entra em loop infinito se houver um ciclo nos dados", () => {
+    const portarias = [
+      portaria({ id: "p1", numero: "0001/2021", revoga: ["0002/2021"] }),
+      portaria({ id: "p2", numero: "0002/2021", revoga: ["0001/2021"] }),
+    ];
+    const cadeia = construirCadeiaPortaria(portarias, "0001/2021");
+    expect(cadeia?.entradas.length).toBeLessThanOrEqual(2);
   });
 });

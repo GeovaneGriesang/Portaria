@@ -228,6 +228,54 @@ function escolherSequenciaParaFechar(abertas: SequenciaBruta[], portariaDeEncerr
   });
 }
 
+/**
+ * Linha do tempo da PRÓPRIA portaria (não de um servidor): usa as
+ * referências explícitas de revogação (`revoga`, extraídas do texto —
+ * "Art. 2º Revogar a Portaria nº X, de DATA") pra montar a cadeia de
+ * substituições que leva até `numeroAlvo`, tanto pra trás (o que ela
+ * revogou) quanto pra frente (o que a revogou depois). Mais confiável que
+ * `construirSequencias` pra esse caso — não depende da extração de
+ * servidor ter dado certo, então funciona mesmo quando ela falha (ex.:
+ * tabelas de gestor/fiscal de contrato com nomes malformados).
+ */
+export function construirCadeiaPortaria(portarias: Portaria[], numeroAlvo: string): Sequencia | null {
+  const porNumero = new Map(portarias.map((portaria) => [portaria.numero, portaria]));
+  const revogadaPor = new Map<string, Portaria>();
+  for (const portaria of portarias) {
+    for (const numeroRevogado of portaria.revoga ?? []) {
+      if (!revogadaPor.has(numeroRevogado)) revogadaPor.set(numeroRevogado, portaria);
+    }
+  }
+
+  const alvo = porNumero.get(numeroAlvo);
+  if (!alvo) return null;
+
+  // Anda pra tras ate achar o inicio da cadeia (a portaria mais antiga que ninguem revogou).
+  let inicioCadeia = alvo;
+  const vistosParaTras = new Set([inicioCadeia.numero]);
+  while (true) {
+    const numeroAnterior = inicioCadeia.revoga?.[0];
+    const anterior = numeroAnterior ? porNumero.get(numeroAnterior) : undefined;
+    if (!anterior || vistosParaTras.has(anterior.numero)) break;
+    inicioCadeia = anterior;
+    vistosParaTras.add(anterior.numero);
+  }
+
+  // Anda pra frente coletando toda a cadeia, do inicio ate a mais recente.
+  const membros: Portaria[] = [inicioCadeia];
+  const vistosParaFrente = new Set([inicioCadeia.numero]);
+  let atual = inicioCadeia;
+  while (revogadaPor.has(atual.numero)) {
+    const proxima = revogadaPor.get(atual.numero)!;
+    if (vistosParaFrente.has(proxima.numero)) break;
+    membros.push(proxima);
+    vistosParaFrente.add(proxima.numero);
+    atual = proxima;
+  }
+
+  return calcularResumoSequencia({ membros, encerradaPor: undefined });
+}
+
 function calcularResumoSequencia({ membros, encerradaPor }: SequenciaBruta): Sequencia {
   const entradas: EntradaSequencia[] = membros.map((portaria, indice) => {
     const proxima = membros[indice + 1];

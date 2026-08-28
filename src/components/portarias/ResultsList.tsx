@@ -4,6 +4,7 @@ import { useState } from "react";
 import { assetUrl } from "@/lib/basePath";
 import { calcularDuracao, formatarDataBr, formatarDuracao, isAtiva } from "@/lib/status";
 import { TIPO_LABELS, type Portaria, type Servidor } from "@/lib/types";
+import { EvolucaoPortaria } from "./EvolucaoPortaria";
 import { EvolucaoServidor } from "./EvolucaoServidor";
 
 interface ResultsListProps {
@@ -16,6 +17,7 @@ interface ResultsListProps {
 
 export function ResultsList({ portarias, revogadas, selecionadas, onToggleSelecionada }: ResultsListProps) {
   const [servidorEvolucao, setServidorEvolucao] = useState<Servidor | null>(null);
+  const [portariaEvolucao, setPortariaEvolucao] = useState<string | null>(null);
 
   if (portarias.length === 0) {
     return (
@@ -55,7 +57,9 @@ export function ResultsList({ portarias, revogadas, selecionadas, onToggleSeleci
                   className={`rounded-full px-2 py-0.5 text-xs font-medium ${
                     ativa
                       ? "bg-if-green/10 text-if-green"
-                      : "bg-neutral-100 text-neutral-500 dark:bg-neutral-800 dark:text-neutral-400"
+                      : revogada
+                        ? "bg-red-100 text-red-600 dark:bg-red-950/40 dark:text-red-400"
+                        : "bg-orange-100 text-orange-600 dark:bg-orange-950/40 dark:text-orange-400"
                   }`}
                 >
                   {ativa ? "Ativa" : revogada ? "Revogada" : "Expirada"}
@@ -63,20 +67,30 @@ export function ResultsList({ portarias, revogadas, selecionadas, onToggleSeleci
                 {portaria.tipos.map((tipo) => (
                   <span
                     key={tipo}
-                    className="rounded-full bg-neutral-100 px-2 py-0.5 text-xs text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300"
+                    className={`rounded-full px-2 py-0.5 text-xs ${
+                      tipo === "designacao"
+                        ? "bg-blue-100 text-blue-700 dark:bg-blue-950/40 dark:text-blue-400"
+                        : "bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300"
+                    }`}
                   >
                     {TIPO_LABELS[tipo]}
                   </span>
                 ))}
+                <button
+                  type="button"
+                  onClick={() => setPortariaEvolucao(portaria.numero)}
+                  className="text-xs font-medium text-if-green underline-offset-2 hover:underline"
+                >
+                  Ver linha do tempo
+                </button>
               </div>
 
               <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{portaria.unidade}</p>
               {portaria.ementa && <p className="mt-1 text-sm text-neutral-700 dark:text-neutral-300">{portaria.ementa}</p>}
 
-              <p className="mt-2 flex flex-wrap items-center gap-x-1 text-sm text-neutral-700 dark:text-neutral-300">
-                {portaria.servidores.map((servidor, indice) => (
-                  <span key={servidor.siape ?? servidor.nome}>
-                    {indice > 0 && "; "}
+              <div className="mt-2 flex flex-col gap-0.5 text-sm text-neutral-700 dark:text-neutral-300">
+                {portaria.servidores.map((servidor) => (
+                  <div key={servidor.siape ?? servidor.nome}>
                     {servidor.nome}
                     {servidor.siape && ` (SIAPE ${servidor.siape})`}{" "}
                     <button
@@ -86,9 +100,9 @@ export function ResultsList({ portarias, revogadas, selecionadas, onToggleSeleci
                     >
                       Ver linha do tempo
                     </button>
-                  </span>
+                  </div>
                 ))}
-              </p>
+              </div>
 
               <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
                 Vigência: {formatarDataBr(portaria.dataInicio)} até{" "}
@@ -109,6 +123,7 @@ export function ResultsList({ portarias, revogadas, selecionadas, onToggleSeleci
       })}
       </ul>
       {servidorEvolucao && <EvolucaoServidor servidor={servidorEvolucao} onFechar={() => setServidorEvolucao(null)} />}
+      {portariaEvolucao && <EvolucaoPortaria numero={portariaEvolucao} onFechar={() => setPortariaEvolucao(null)} />}
     </>
   );
 }
