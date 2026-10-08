@@ -86,3 +86,23 @@ export const UNIDADES = [
   "Câmpus Avançado Jaguarão",
   "Câmpus Avançado Novo Hamburgo",
 ] as const;
+
+/**
+ * Documentos da subpasta "Outros atos" de cada mês — Resolução do CONSUP,
+ * Instrução Normativa, Nota Técnica etc. Séries de numeração e órgãos
+ * emissores próprios, bem mais heterogêneos que portaria: sem servidores,
+ * sem vigência/status ativa-expirada, sem unidade fixa.
+ */
+export interface OutroAto {
+  id: string;
+  tipo: string;
+  /** Órgão/unidade emissora quando o nome do arquivo deixa isso explícito (ex.: "PROPESP IFSul"). */
+  orgao?: string | null;
+  numero: string;
+  ano: number;
+  mes: number;
+  /** ISO (yyyy-mm-dd) — data do próprio ato, não "início de vigência" (não há esse conceito aqui). */
+  data: string;
+  arquivo: string;
+  ementa?: string | null;
+}

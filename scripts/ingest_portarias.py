@@ -29,11 +29,34 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_PORTARIAS = ROOT / "public" / "portarias"
 DATA_PORTARIAS = ROOT / "data" / "portarias"
+DATA_OUTROS_ATOS = ROOT / "data" / "outros_atos"
 
 FILENAME_RE = re.compile(
     r"^(Portaria_de_pessoal|Portaria_IFSul|Portaria)_(\d+)_(\d{4})-(\d{2})-(\d{2})(?:_v(\d+))?\.pdf$",
     re.IGNORECASE,
 )
+
+# Cada pasta de mes tem uma subpasta "Outros atos" com documentos que NAO sao
+# portarias (Resolucao do CONSUP, Instrucao Normativa, Nota Tecnica etc.) —
+# series de numeracao e orgaos emissores proprios, bem mais heterogeneos que
+# o nome de arquivo das portarias. O nome do arquivo tem sempre o formato
+# "<prefixo com o tipo e orgao>_<numero>_<data>[_vN].pdf"; numero nao pode
+# conter "_" (senao o grupo guloso do prefixo engoliria o resto do nome).
+OUTRO_ATO_FILENAME_RE = re.compile(
+    r"^(?P<prefixo>.+?)_(?P<numero>[0-9A-Za-z\-]+)_(?P<ano>\d{4})-(?P<mes>\d{2})-(?P<dia>\d{2})(?:_v(?P<versao>\d+))?\.pdf$",
+    re.IGNORECASE,
+)
+
+# Ordem importa: padroes mais especificos antes dos genericos (ex.: a
+# "Resolucao CONSUP" tem que bater antes do "Resolucao" cru).
+TIPOS_OUTRO_ATO: list[tuple[str, str]] = [
+    (r"^Resolucao_CONSUP", "Resolução CONSUP"),
+    (r"^Resolucao", "Resolução"),
+    (r"^Instrucao_Normativa", "Instrução Normativa"),
+    (r"^Nota_Tecnica", "Nota Técnica"),
+    (r"^Edital", "Edital"),
+    (r"^Ordem_de_Servico", "Ordem de Serviço"),
+]
 
 
 def fuzzy(frase: str) -> str:
@@ -610,11 +633,109 @@ def processar_arquivo(caminho: Path, unidades_canonicas: list[str]) -> dict | No
     return {"entrada": entrada, "texto": texto, "baixa_confianca": baixa_confianca, "motivo_revisao": [], "versao": versao_num}
 
 
+def classificar_tipo_outro_ato(prefixo: str) -> tuple[str, str | None]:
+    """Devolve (tipo legivel, orgao) a partir do prefixo do nome do arquivo
+    (tudo antes de "_<numero>_<data>.pdf"). `orgao` e o que sobra do prefixo
+    depois de remover o tipo reconhecido (ex.: "PROPESP IFSul", "Campus
+    Pelotas-Visconde da Graca") — None quando so sobra "IFSul"/nada, que nao
+    agrega informacao (a Resolucao CONSUP e sempre do IFSul como um todo)."""
+    for padrao, label in TIPOS_OUTRO_ATO:
+        m = re.match(padrao, prefixo, re.IGNORECASE)
+        if not m:
+            continue
+        resto = prefixo[m.end() :].strip("_").replace("_", " ").replace("-", " - ").strip()
+        orgao = resto if resto and resto.lower() != "ifsul" else None
+        return label, orgao
+
+    return prefixo.replace("_", " ").strip(), None
+
+
+def processar_outro_ato(caminho: Path) -> dict | None:
+    m = OUTRO_ATO_FILENAME_RE.match(caminho.name)
+    if not m:
+        print(f"AVISO: nome fora do padrao (outro ato), ignorado: {caminho.name}", file=sys.stderr)
+        return None
+
+    prefixo, numero, ano, mes, dia, versao = (
+        m.group("prefixo"), m.group("numero"), m.group("ano"), m.group("mes"), m.group("dia"), m.group("versao"),
+    )
+    versao_num = int(versao) if versao else 1
+    tipo, orgao = classificar_tipo_outro_ato(prefixo)
+
+    reader = PdfReader(str(caminho))
+    texto_bruto = "\n".join(p.extract_text() or "" for p in reader.pages)
+    corpo = corpo_operativo(texto_bruto)
+    ementa = extrair_ementa(corpo)
+    texto = normalizar_espacos(corpo)
+
+    relativo = caminho.relative_to(PUBLIC_PORTARIAS.parent).as_posix()
+    slug = re.sub(r"[^0-9a-z]+", "-", f"{prefixo}-{numero}".lower()).strip("-")
+
+    entrada = {
+        "id": f"{ano}-{slug}",
+        "tipo": tipo,
+        "orgao": orgao,
+        "numero": f"{numero}/{ano}",
+        "ano": int(ano),
+        "mes": int(mes),
+        "data": f"{ano}-{mes}-{dia}",
+        "arquivo": relativo,
+        "ementa": ementa or None,
+    }
+    return {"entrada": entrada, "texto": texto, "versao": versao_num}
+
+
+def main_outros_atos(ano: int) -> None:
+    origem = PUBLIC_PORTARIAS / str(ano)
+    if not origem.exists():
+        print(f"ERRO: {origem} nao existe", file=sys.stderr)
+        sys.exit(1)
+
+    arquivos = sorted(p for p in origem.rglob("*.pdf") if p.parent.name == "Outros atos")
+    print(f"Processando {len(arquivos)} outros atos de {ano}...", file=sys.stderr)
+
+    por_id: dict[str, dict] = {}
+    for i, caminho in enumerate(arquivos):
+        resultado = processar_outro_ato(caminho)
+        if resultado is None:
+            continue
+        id_ = resultado["entrada"]["id"]
+        existente = por_id.get(id_)
+        if existente is None or resultado["versao"] >= existente["versao"]:
+            por_id[id_] = resultado
+        if i % 200 == 0:
+            print(f"  ...{i}/{len(arquivos)}", file=sys.stderr)
+
+    resultados = [r["entrada"] for r in por_id.values()]
+    textos = {r["entrada"]["id"]: r["texto"] for r in por_id.values()}
+
+    DATA_OUTROS_ATOS.mkdir(parents=True, exist_ok=True)
+    destino = DATA_OUTROS_ATOS / f"{ano}.json"
+    with open(destino, "w", encoding="utf-8") as f:
+        json.dump(resultados, f, ensure_ascii=False, indent=2)
+
+    destino_texto = DATA_OUTROS_ATOS / f"{ano}.texto.json"
+    with open(destino_texto, "w", encoding="utf-8") as f:
+        json.dump(textos, f, ensure_ascii=False, indent=2)
+
+    print(f"\nGravado {destino} com {len(resultados)} outros atos.", file=sys.stderr)
+    print(f"Gravado {destino_texto} (texto integral, para busca por conteúdo).", file=sys.stderr)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ano", type=int)
     parser.add_argument("--revisao", action="store_true", help="grava relatorio de entradas de baixa confianca")
+    parser.add_argument(
+        "--outros-atos",
+        action="store_true",
+        help="ingere a subpasta 'Outros atos' de cada mes (Resolucao, Instrucao Normativa etc.) em vez das portarias",
+    )
     args = parser.parse_args()
+
+    if args.outros_atos:
+        main_outros_atos(args.ano)
+        return
 
     origem = PUBLIC_PORTARIAS / str(args.ano)
     if not origem.exists():
