@@ -95,6 +95,8 @@ export function OutrosAtosExplorer({ estatisticasIniciais, tiposDisponiveis }: O
               totalPaginas={totalPaginas}
               total={resultado.total}
               onIrParaPagina={(pagina) => buscar(filtrosAplicados, tamanhoPaginaAplicado, pagina)}
+              tamanhoPagina={tamanhoPaginaAplicado}
+              onMudarTamanhoPagina={(tamanho) => buscar(filtrosAplicados, tamanho, 1)}
               disabled={buscando}
             />
           )}
@@ -111,6 +113,8 @@ export function OutrosAtosExplorer({ estatisticasIniciais, tiposDisponiveis }: O
               totalPaginas={totalPaginas}
               total={resultado.total}
               onIrParaPagina={(pagina) => buscar(filtrosAplicados, tamanhoPaginaAplicado, pagina)}
+              tamanhoPagina={tamanhoPaginaAplicado}
+              onMudarTamanhoPagina={(tamanho) => buscar(filtrosAplicados, tamanho, 1)}
               disabled={buscando}
             />
           )}

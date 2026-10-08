@@ -115,6 +115,8 @@ export function PortariasExplorer({ estatisticasIniciais, periodoInicial }: Port
               totalPaginas={totalPaginas}
               total={resultado.total}
               onIrParaPagina={(pagina) => buscar(filtrosAplicados, tamanhoPaginaAplicado, pagina)}
+              tamanhoPagina={tamanhoPaginaAplicado}
+              onMudarTamanhoPagina={(tamanho) => buscar(filtrosAplicados, tamanho, 1)}
               disabled={buscando}
             />
           )}
@@ -136,6 +138,8 @@ export function PortariasExplorer({ estatisticasIniciais, periodoInicial }: Port
               totalPaginas={totalPaginas}
               total={resultado.total}
               onIrParaPagina={(pagina) => buscar(filtrosAplicados, tamanhoPaginaAplicado, pagina)}
+              tamanhoPagina={tamanhoPaginaAplicado}
+              onMudarTamanhoPagina={(tamanho) => buscar(filtrosAplicados, tamanho, 1)}
               disabled={buscando}
             />
           )}
