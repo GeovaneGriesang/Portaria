@@ -110,6 +110,16 @@ export function PortariasExplorer({ estatisticasIniciais, periodoInicial }: Port
           )}
 
           {resultado && (
+            <Pagination
+              pagina={resultado.pagina}
+              totalPaginas={totalPaginas}
+              total={resultado.total}
+              onIrParaPagina={(pagina) => buscar(filtrosAplicados, tamanhoPaginaAplicado, pagina)}
+              disabled={buscando}
+            />
+          )}
+
+          {resultado && (
             <div className={buscando ? "pointer-events-none opacity-50" : undefined}>
               <ResultsList
                 portarias={resultado.portarias}

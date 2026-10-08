@@ -90,6 +90,16 @@ export function OutrosAtosExplorer({ estatisticasIniciais, tiposDisponiveis }: O
           )}
 
           {resultado && (
+            <Pagination
+              pagina={resultado.pagina}
+              totalPaginas={totalPaginas}
+              total={resultado.total}
+              onIrParaPagina={(pagina) => buscar(filtrosAplicados, tamanhoPaginaAplicado, pagina)}
+              disabled={buscando}
+            />
+          )}
+
+          {resultado && (
             <div className={buscando ? "pointer-events-none opacity-50" : undefined}>
               <ResultsListOutrosAtos atos={resultado.atos} />
             </div>

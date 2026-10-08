@@ -7,7 +7,7 @@ interface PaginationProps {
 }
 
 const BUTTON_CLASS =
-  "rounded-md border border-neutral-300 px-3 py-1.5 text-sm text-neutral-700 hover:bg-neutral-50 disabled:cursor-not-allowed disabled:opacity-40 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800";
+  "rounded-md border border-if-green px-3 py-1.5 text-sm font-medium text-if-green hover:bg-if-green/10 disabled:cursor-not-allowed disabled:border-neutral-300 disabled:text-neutral-400 disabled:hover:bg-transparent dark:disabled:border-neutral-700 dark:disabled:text-neutral-600";
 
 export function Pagination({ pagina, totalPaginas, total, onIrParaPagina, disabled }: PaginationProps) {
   if (totalPaginas <= 1) return null;

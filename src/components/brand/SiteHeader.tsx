@@ -7,7 +7,7 @@ const LINK_CLASS =
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-neutral-200 bg-white px-4 py-4 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950">
+    <header className="sticky top-0 z-40 border-b border-neutral-200 bg-white px-4 py-4 sm:px-6 dark:border-neutral-800 dark:bg-neutral-950">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3">
         <Link href="/" className="flex items-center gap-3">
           <InstitutoFederalMark size={32} />
