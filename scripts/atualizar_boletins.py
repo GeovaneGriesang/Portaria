@@ -259,7 +259,7 @@ def versionar(resultados: list[dict]) -> None:
         log("Nada mudou em data/; sem commit.")
         return
     rodar(["git", "commit", "-m", f"Desmembra e ingere {plural} de {meses}\n\n{corpo}", "--", "data"])
-    rodar(["git", "push"])
+    rodar(["git", "push", "origin", "HEAD"])
 
 
 # ---------------------------------------------------------------------------
