@@ -27,6 +27,8 @@ Configuracao local (fora do repositorio), em
     usuario = <usuario ssh>
     chave = <caminho da chave ssh>
     pasta = <pasta do app no servidor>
+    url_portaria = <endereco publico do app>
+    urls_vizinhas = <outros sites da mesma maquina, separados por espaco>
 
     [whatsapp]
     telefone = 5551999999999
@@ -134,7 +136,9 @@ def decodificar(dados: bytes | None) -> str:
 def rodar(cmd: list[str], cwd: Path = ROOT, entrada: bytes | None = None) -> subprocess.CompletedProcess:
     log("$ " + " ".join(cmd))
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
-    proc = subprocess.run(cmd, cwd=cwd, input=entrada, capture_output=True, env=env)
+    # Sem janela de console quando roda pelo Agendador de Tarefas (pythonw).
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    proc = subprocess.run(cmd, cwd=cwd, input=entrada, capture_output=True, env=env, creationflags=flags)
     saida, erro = decodificar(proc.stdout), decodificar(proc.stderr)
     proc.saida, proc.erro = saida, erro  # type: ignore[attr-defined]
     if proc.returncode != 0:
@@ -276,25 +280,36 @@ def ssh_base(cfg: configparser.ConfigParser) -> list[str]:
 def publicar(cfg: configparser.ConfigParser, resultados: list[dict]) -> None:
     destino = cfg.get("deploy", "pasta")
     buffer = io.BytesIO()
+    def permissoes_unix(info: tarfile.TarInfo) -> tarfile.TarInfo:
+        # No Windows o tarfile marca pastas sem permissao de escrita.
+        info.mode = 0o755 if info.isdir() else 0o644
+        info.uid = info.gid = 0
+        info.uname = info.gname = "root"
+        return info
+
     with tarfile.open(fileobj=buffer, mode="w", format=tarfile.PAX_FORMAT) as tar:
-        tar.add(ROOT / "data", arcname="data")
+        tar.add(ROOT / "data", arcname="data", filter=permissoes_unix)
         for r in resultados:
-            tar.add(r["pasta"], arcname=r["pasta"].relative_to(ROOT).as_posix())
+            tar.add(r["pasta"], arcname=r["pasta"].relative_to(ROOT).as_posix(), filter=permissoes_unix)
     log(f"Enviando {buffer.tell() / 1_048_576:.1f} MB ao servidor")
     rodar(ssh_base(cfg) + [f"tar -xf - -C {destino}"], entrada=buffer.getvalue())
 
     rodar(ssh_base(cfg) + [f"cd {destino} && npm install --no-audit --no-fund && npm run build"])
     rodar(ssh_base(cfg) + ["pm2 restart portaria && pm2 save"])
 
+    # Enderecos publicos: a distribuicao de portas internas dos outros sites
+    # da maquina muda com o tempo, o que o publico ve nao.
+    url_portaria = cfg.get("deploy", "url_portaria", fallback="")
+    outras_urls = cfg.get("deploy", "urls_vizinhas", fallback="").split()
     checagem = rodar(ssh_base(cfg) + [
-        "sleep 8; for u in http://localhost:3003/portaria http://localhost:3002/matriz http://localhost:3000; "
+        f"sleep 8; for u in {url_portaria} {' '.join(outras_urls)}; "
         "do echo \"$u $(curl -s -o /dev/null -w '%{http_code}' $u)\"; done"
     ]).saida  # type: ignore[attr-defined]
     log("Checagem:\n" + checagem.strip())
     codigos = dict(linha.split() for linha in checagem.strip().splitlines() if linha.strip())
-    if codigos.get("http://localhost:3003/portaria") != "200":
+    if codigos.get(url_portaria) != "200":
         raise FalhaAtualizacao(f"o site das portarias não respondeu 200 depois do deploy: {codigos}")
-    outros_fora = {u: c for u, c in codigos.items() if "3003" not in u and c.startswith("5")}
+    outros_fora = {u: c for u, c in codigos.items() if u != url_portaria and not c.startswith(("2", "3"))}
     if outros_fora:
         raise FalhaAtualizacao(f"outro site da máquina respondeu erro depois do deploy: {outros_fora}")
 
