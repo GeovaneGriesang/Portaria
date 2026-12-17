@@ -187,7 +187,7 @@ describe("construirSequencias", () => {
 
   it("trata dataFim: null (valor real do JSON gerado pela ingestão) como em andamento, não crasha", () => {
     // A ingestão grava "dataFim": null (não omite o campo) quando não há data de
-    // fim conhecida — bug real reproduzido em produção: sem essa normalização,
+    // fim conhecida, bug real reproduzido em produção: sem essa normalização,
     // `fim` ficava `null` em vez de `undefined` e quebrava a UI em
     // formatarDataBr(null).split(...).
     const portarias = [

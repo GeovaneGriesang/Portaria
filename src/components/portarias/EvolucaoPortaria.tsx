@@ -53,7 +53,7 @@ export function EvolucaoPortaria({ numero, onFechar }: EvolucaoPortariaProps) {
 
         {resposta?.cadeia && resposta.cadeia.entradas.length === 1 && !carregando && (
           <p className="mb-3 text-sm text-neutral-500 dark:text-neutral-400">
-            Nenhuma outra portaria revoga ou é revogada por esta — vigência isolada.
+            Nenhuma outra portaria revoga ou é revogada por esta (vigência isolada).
           </p>
         )}
 

@@ -37,7 +37,7 @@ FILENAME_RE = re.compile(
 )
 
 # Cada pasta de mes tem uma subpasta "Outros atos" com documentos que NAO sao
-# portarias (Resolucao do CONSUP, Instrucao Normativa, Nota Tecnica etc.) —
+# portarias (Resolucao do CONSUP, Instrucao Normativa, Nota Tecnica etc.),
 # series de numeracao e orgaos emissores proprios, bem mais heterogeneos que
 # o nome de arquivo das portarias. O nome do arquivo tem sempre o formato
 # "<prefixo com o tipo e orgao>_<numero>_<data>[_vN].pdf"; numero nao pode
@@ -61,11 +61,11 @@ TIPOS_OUTRO_ATO: list[tuple[str, str]] = [
 
 def fuzzy(frase: str) -> str:
     """Constroi um padrao regex tolerante a um espaco extra inserido no meio
-    de palavras — artefato comum do texto extraido destes PDFs (kerning do
+    de palavras, artefato comum do texto extraido destes PDFs (kerning do
     layout original), que atinge palavras aleatorias em qualquer parte do
     documento (ex.: "segue" vira "s egue", "servidores" vira "servid ores",
     "Codigo Verificador" vira "Codi go Ver i fi c a dor"). So `\\s*` entre
-    caracteres literais fixos, sem grupos repetidos aninhados — nao sofre o
+    caracteres literais fixos, sem grupos repetidos aninhados, nao sofre o
     catastrophic backtracking que motivou a reescrita do regex de nomes."""
     palavras_fuzzy = [r"\s*".join(re.escape(c) for c in palavra) for palavra in frase.split(" ")]
     return r"\s+".join(palavras_fuzzy)
@@ -100,7 +100,7 @@ TIPO_KEYWORDS: dict[str, list[str]] = {
     "retificacao": [r"\bretificar\b", r"retifica[cç][aã]o"],
     # designacao por ultimo: e o verbo mais generico, varios outros tipos
     # tambem "designam" (uma comissao, um GT etc.) entao nao deve suprimir
-    # os demais — mantemos tudo em uma lista e uma portaria pode ter N tipos.
+    # os demais, mantemos tudo em uma lista e uma portaria pode ter N tipos.
     "designacao": [r"\bdesignar\b", r"\bdesigna\b", r"designa[çc][ãa]o"],
 }
 
@@ -115,7 +115,7 @@ DATA_INICIO_EXPLICITA_RE = re.compile(
 )
 
 # Referencia explicita a outra portaria sendo revogada/tornada sem efeito
-# (ex.: "Art. 2° Revogar a Portaria nº 1993, de 24 de julho de 2025") — usada
+# (ex.: "Art. 2° Revogar a Portaria nº 1993, de 24 de julho de 2025"), usada
 # pra saber quando uma portaria expirou por ter sido substituida, nao so por
 # ter passado da data de fim. Exige a data por extenso junto do numero (nao
 # so o numero) pra reduzir falso positivo e pra conseguir o ANO da portaria
@@ -126,10 +126,10 @@ MESES_PT = {
 }
 # fuzzy() em cada mes (nao um generico [a-z]+) porque o mesmo artefato de
 # espaco-fantasma no meio de palavras (ex.: "setembro" -> "setembr o") atinge
-# nomes de mes tambem — um [a-zà-ÿ]+ simples para de capturar no espaco e
+# nomes de mes tambem, um [a-zà-ÿ]+ simples para de capturar no espaco e
 # perde a referencia inteira. A data aparece tanto por extenso ("de 24 de
 # julho de 2025") quanto numerica ("de 16/09/2021", tambem sujeita ao mesmo
-# artefato de espaco em volta das barras) — as duas sao aceitas.
+# artefato de espaco em volta das barras), as duas sao aceitas.
 _ALTERNATIVAS_MES = "|".join(fuzzy(mes) for mes in MESES_PT)
 REVOGA_RE = re.compile(
     r"(?:" + fuzzy("revogar") + r"|" + fuzzy("tornar sem efeito") + r")"
@@ -140,10 +140,10 @@ REVOGA_RE = re.compile(
 )
 
 # Lista de nomes candidatos: captura apos "servidor(a)(s)/docente/discente/
-# equipe formada por" ate um terminador tipico. Best-effort — nomes com
+# equipe formada por" ate um terminador tipico. Best-effort, nomes com
 # hifen/apostrofo (D'Avila) e acentos sao aceitos; espacos duplos de
 # artefatos do pdf sao tratados por parece_nome_valido (so exige que a
-# PRIMEIRA palavra comece maiuscula, nao todas — um fragmento tipo "Pena
+# PRIMEIRA palavra comece maiuscula, nao todas, um fragmento tipo "Pena
 # lvade Farias" nao pode reprovar o nome inteiro por causa de um artefato
 # de espacamento do pdf).
 # "\bpara\b" generico (nao so "para exercer/desempenhar") cobre tanto "NOME
@@ -167,7 +167,7 @@ BLOCO_NOMES_RE = re.compile(
 # a frase de abertura destas portarias (ex.: "designar a equipe abaixo
 # relacionada para, sob a coordenacao do primeiro, constituir o Colegiado do
 # Curso Superior de Tecnologia...") as vezes contem "abaixo relacionada"
-# BEM ANTES do cabecalho de verdade — comecar a varredura logo apos essa
+# BEM ANTES do cabecalho de verdade, comecar a varredura logo apos essa
 # frase pega o meio dela mesma, onde uma quebra de linha do pypdf pode
 # parecer um "Nome Sobrenome" e virar um falso beneficiario.
 # [\s\S] (nao so [^\n]) porque em algumas extracoes cada palavra do
@@ -176,8 +176,8 @@ _PADRAO_CABECALHO_TABELA = fuzzy("nome") + r"[\s\S]{0,40}" + fuzzy("segmento") +
 CABECALHO_TABELA_RE = re.compile(_PADRAO_CABECALHO_TABELA, re.IGNORECASE)
 
 # Tabelas de gestor/fiscal de contrato (ex.: designacoes por Instrucao
-# Normativa SEGES/MPDG nº 5) usam a ordem INVERTIDA "Função Nome SIAPE Nº"
-# — cada linha e "Gestor do Contrato Fulano de Tal 1234567", funcao ANTES
+# Normativa SEGES/MPDG nº 5) usam a ordem INVERTIDA "Função Nome SIAPE Nº",
+# cada linha e "Gestor do Contrato Fulano de Tal 1234567", funcao ANTES
 # do nome. extrair_nome_de_linha_tabela (que assume nome no inicio da
 # linha) sozinho nao da conta: sem esse cabecalho especifico pra saber que
 # e preciso descartar o prefixo de funcao primeiro, ele lia "Gestor",
@@ -194,11 +194,11 @@ PALAVRAS_FUNCAO_CONTRATO = {
 
 def remover_prefixo_funcao(palavras: list[str]) -> list[str]:
     """Descarta as palavras iniciais de uma linha "Função Nome SIAPE" que
-    descrevem o papel (ex.: "Gestor do Contrato -", "Fiscal Técnico –
+    descrevem o papel (ex.: "Gestor do Contrato -", "Fiscal Técnico -
     Substituto"), devolvendo so a partir de onde o nome de verdade comeca."""
     i = 0
     while i < len(palavras):
-        limpa = remover_acentos(palavras[i]).lower().strip(",.;:-–")
+        limpa = remover_acentos(palavras[i]).lower().strip(",.;:-\u2013")
         if limpa and limpa not in PALAVRAS_FUNCAO_CONTRATO:
             break
         i += 1
@@ -206,12 +206,12 @@ def remover_prefixo_funcao(palavras: list[str]) -> list[str]:
 
 # Gatilho de listas tabulares (ex.: "conforme segue:\nNOME DE PARA VIGENCIA\n
 # Fulano de Tal\nI IV 03/12/2020"), onde nao ha um substantivo-ancora do tipo
-# "servidor" antes de cada nome — sao vistos em portarias de progressao,
+# "servidor" antes de cada nome, sao vistos em portarias de progressao,
 # aceleracao da promocao e incentivo a qualificacao com varios beneficiarios,
 # e tambem (ultima alternativa) em designacoes de colegiado/comissao cuja
 # frase de abertura nao tem nenhuma das frases acima (ex.: "designar o grupo
 # relacionado para, sob a coordenacao do primeiro, constituir o
-# Colegiado...") — nesses casos o proprio cabecalho da tabela e o gatilho.
+# Colegiado..."), nesses casos o proprio cabecalho da tabela e o gatilho.
 GATILHO_TABELA_RE = re.compile(
     fuzzy("conforme segue") + r"|" + fuzzy("abaixo relacionad") + r"\w*" + r"|" + fuzzy("quadro abaixo")
     + r"|" + _PADRAO_CABECALHO_TABELA,
@@ -220,7 +220,7 @@ GATILHO_TABELA_RE = re.compile(
 
 # Linha de rodape (codigo verificador/autenticacao do SUAP) que a extracao do
 # pypdf as vezes intercala NO MEIO da tabela de nomes (a posicao visual do
-# QR code cai dentro da area da tabela) — sem esse filtro ela e capturada
+# QR code cai dentro da area da tabela), sem esse filtro ela e capturada
 # como se fosse mais um nome de servidor.
 RODAPE_VERIFICACAO_RE = re.compile(fuzzy("código verificador") + r"|" + fuzzy("código de autenticação"), re.IGNORECASE)
 
@@ -234,12 +234,12 @@ CODIGO_LINHA_RE = re.compile(r"^[\sIVX%\d/\.\-]+$")
 PARTICULAS = {"de", "da", "do", "dos", "das", "e", "junior", "júnior", "neto", "filho", "j."}
 
 # Descritores que aparecem ENTRE a ancora e o nome de verdade em construcoes
-# como "ex-servidor falecido NOME" (pensao por morte) — removidos antes de
+# como "ex-servidor falecido NOME" (pensao por morte), removidos antes de
 # validar o nome, senao "falecido" reprova o candidato inteiro.
 DESCRITORES_LIDERANTES = {"falecido", "falecida", "aposentado", "aposentada", "exservidor", "ex-servidor"}
 
 # Palavras de referencia documental ou de coluna de tabela que, capitalizadas,
-# tem cara de nome mas nao sao — cortam a captura do prefixo antes de virar
+# tem cara de nome mas nao sao, cortam a captura do prefixo antes de virar
 # "Fulano da Portaria", "Fulano Direta" (coluna "Relacao") ou "Fulano TAE"
 # (coluna "Segmento": as duas categorias de servidor do IFSul, TAE e Docente).
 PALAVRAS_NAO_NOME = {
@@ -265,7 +265,7 @@ def parece_nome_valido(candidato: str) -> bool:
 def prefixo_nome_provavel(bloco: str) -> str | None:
     """Fallback quando o bloco capturado nao separa em fragmentos validos por
     virgula (ex.: terminador do BLOCO_NOMES_RE so bateu bem mais adiante,
-    trazendo uma frase inteira junto) — pega so a sequencia inicial de
+    trazendo uma frase inteira junto), pega so a sequencia inicial de
     palavras com cara de nome (maiusculas ou particulas), como
     extrai_nome_de_linha_tabela faz para linhas de tabela."""
     palavras = bloco.split()
@@ -306,7 +306,7 @@ def dividir_lista_nomes(bloco: str) -> list[str]:
         nomes.append(parte)
 
     # Nenhuma virgula separou nada (bloco inteiro virou 1 fragmento longo
-    # demais, ex.: terminador so bateu no fim da frase) — tenta so o prefixo.
+    # demais, ex.: terminador so bateu no fim da frase), tenta so o prefixo.
     if not nomes:
         prefixo = prefixo_nome_provavel(bloco)
         if prefixo:
@@ -329,7 +329,7 @@ def eh_linha_apenas_codigo(linha: str) -> bool:
 # \nCargo" (ex.: "Rodrigo Nascimento da Silva\nPro-reitor de Ensino"). Sem
 # checar isso, o nome de quem assina vaza pra dentro da lista de
 # beneficiarios da tabela. Cargos tipicos observados nas assinaturas do
-# IFSul — se a linha SEGUINTE a um nome bate com um destes, o nome atual e a
+# IFSul, se a linha SEGUINTE a um nome bate com um destes, o nome atual e a
 # assinatura, nao um beneficiario, e a varredura da tabela para ali.
 CARGO_ASSINATURA_RE = re.compile(
     r"^(reitor|reitora|vice[\s\-]?reitor|vice[\s\-]?reitora|pr[oó][\s\-]?reitor|pr[oó][\s\-]?reitora|"
@@ -342,7 +342,7 @@ def extrair_nome_de_linha_tabela(linha: str) -> tuple[str, str | None] | None:
     """Extrai o nome no inicio da linha, parando no primeiro codigo de
     classe/padrao (numeral romano isolado), data ou percentual. Quando a
     linha e do formato "Nome Segmento SIAPE" (ex.: 2022 em diante), o token
-    que causou a parada costuma ser o proprio numero do SIAPE — devolvido
+    que causou a parada costuma ser o proprio numero do SIAPE, devolvido
     junto, ja que aqui a confianca e alta (um numero por linha, ao lado do
     nome, sem ambiguidade de quem e de quem)."""
     palavras = linha.split()
@@ -364,7 +364,7 @@ def extrair_nome_de_linha_tabela(linha: str) -> tuple[str, str | None] | None:
         return None
 
     # O SIAPE pode estar logo depois de onde o nome parou, mesmo que a parada
-    # tenha sido por uma palavra de coluna (ex.: "TAE"/"Docente") antes dele —
+    # tenha sido por uma palavra de coluna (ex.: "TAE"/"Docente") antes dele,
     # ex.: "Natalia Dias TAE 1599919" para em "TAE", mas o SIAPE vem em seguida.
     siape = next((p for p in palavras[parou_em : parou_em + 2] if re.fullmatch(r"\d{5,7}", p)), None)
     return " ".join(nome_palavras), siape
@@ -375,7 +375,7 @@ SEGMENTOS_TABELA = {"docente", "tae", "discente"}
 
 def mesclar_linhas_tabela_uma_coluna(linhas: list[str]) -> list[str]:
     """Em algumas extracoes cada campo da tabela (nome, segmento, SIAPE) cai
-    em sua propria linha, em vez de "Nome Segmento SIAPE" numa linha so —
+    em sua propria linha, em vez de "Nome Segmento SIAPE" numa linha so,
     remonta essas linhas para o formato que o parser abaixo espera. Nao
     mexe em nada quando o layout ja vem numa linha so (a linha seguinte a
     um nome nao vai bater com SEGMENTOS_TABELA nesse caso)."""
@@ -405,8 +405,8 @@ def extrair_nomes_tabela(corpo: str) -> list[tuple[str, str | None]]:
     cabecalho_nome = CABECALHO_TABELA_RE.search(corpo, inicio, inicio + 500)
     cabecalho_funcao = CABECALHO_TABELA_FUNCAO_RE.search(corpo, inicio, inicio + 500)
 
-    # Quando os dois cabecalhos aparecem na janela (raro, mas o de funcao —
-    # menos generico — ganha em empate), usa o que vem primeiro no texto.
+    # Quando os dois cabecalhos aparecem na janela (raro, mas o de funcao,
+    # menos generico, ganha em empate), usa o que vem primeiro no texto.
     formato_funcao_primeiro = False
     if cabecalho_funcao and (not cabecalho_nome or cabecalho_funcao.start() <= cabecalho_nome.start()):
         inicio = cabecalho_funcao.end()
@@ -419,7 +419,7 @@ def extrair_nomes_tabela(corpo: str) -> list[tuple[str, str | None]]:
     nomes_vistos: set[str] = set()
     for i, linha in enumerate(linhas):
         # linha vazia ou so pontuacao residual (ex.: ":" sobrando de "segue:")
-        # nao conta como sinal de fim de tabela — so pula.
+        # nao conta como sinal de fim de tabela, so pula.
         if not linha or not any(ch.isalpha() for ch in linha):
             continue
         if eh_linha_cabecalho_tabela(linha) or eh_linha_apenas_codigo(linha) or RODAPE_VERIFICACAO_RE.search(linha):
@@ -444,8 +444,8 @@ def extrair_nomes_tabela(corpo: str) -> list[tuple[str, str | None]]:
 
         nome, siape = resultado
 
-        # Quem assina a portaria aparece logo apos a tabela como "Nome\nCargo"
-        # — se a PROXIMA linha com conteudo for um cargo de assinatura, este
+        # Quem assina a portaria aparece logo apos a tabela como "Nome\nCargo",
+        # se a PROXIMA linha com conteudo for um cargo de assinatura, este
         # nome e o signatario, nao um beneficiario: para aqui sem inclui-lo.
         proxima_com_conteudo = next((l for l in linhas[i + 1 :] if l), "")
         if CARGO_ASSINATURA_RE.search(remover_acentos(proxima_com_conteudo)):
@@ -498,7 +498,7 @@ def remover_acentos(s: str) -> str:
 
 def extrair_servidores(corpo: str) -> tuple[list[dict], bool]:
     """Percorre TODAS as ocorrencias de 'servidor(es)/docente/equipe' no
-    corpo — uma portaria pode designar um titular e, na mesma frase ou em
+    corpo, uma portaria pode designar um titular e, na mesma frase ou em
     frase seguinte, uma lista de substitutos (ex.:
     Portaria_de_pessoal_0001_2021), e so olhar a primeira ocorrencia perderia
     esses nomes. Tambem tenta o padrao tabular ("conforme segue: NOME ...
@@ -549,7 +549,7 @@ def extrair_revogacoes(corpo: str) -> list[str]:
     """Numeros ("NNNN/AAAA", zero-padded como o campo `numero` das entradas)
     das portarias que esta revoga/torna sem efeito. O texto costuma citar o
     numero sem zero a esquerda (ex.: "Portaria nº 76"), diferente do campo
-    `numero` desta ingestao (vem do nome do arquivo, zero-padded) — por isso
+    `numero` desta ingestao (vem do nome do arquivo, zero-padded), por isso
     o zfill(4) abaixo, pra bater com o formato usado em todo o resto do
     dataset na hora de cruzar essa referencia com outra portaria."""
     revogadas: list[str] = []
@@ -609,7 +609,7 @@ def processar_arquivo(caminho: Path, unidades_canonicas: list[str]) -> dict | No
     texto = normalizar_espacos(corpo)
 
     # A partir de 2022 a serie "de pessoal" passou a ser nomeada so
-    # "Portaria_NNNN_..." (sem o "_de_pessoal"), mantendo o mesmo teor —
+    # "Portaria_NNNN_..." (sem o "_de_pessoal"), mantendo o mesmo teor,
     # so "Portaria_IFSul" continua sendo a serie institucional separada.
     serie = "ifsul" if prefixo.lower() == "portaria_ifsul" else "pessoal"
     relativo = caminho.relative_to(PUBLIC_PORTARIAS.parent).as_posix()
@@ -637,7 +637,7 @@ def classificar_tipo_outro_ato(prefixo: str) -> tuple[str, str | None]:
     """Devolve (tipo legivel, orgao) a partir do prefixo do nome do arquivo
     (tudo antes de "_<numero>_<data>.pdf"). `orgao` e o que sobra do prefixo
     depois de remover o tipo reconhecido (ex.: "PROPESP IFSul", "Campus
-    Pelotas-Visconde da Graca") — None quando so sobra "IFSul"/nada, que nao
+    Pelotas-Visconde da Graca"), None quando so sobra "IFSul"/nada, que nao
     agrega informacao (a Resolucao CONSUP e sempre do IFSul como um todo)."""
     for padrao, label in TIPOS_OUTRO_ATO:
         m = re.match(padrao, prefixo, re.IGNORECASE)
@@ -765,7 +765,7 @@ def main() -> None:
 
     # Algumas portarias sao reemitidas com sufixo "_vN" no nome do arquivo
     # (mesma serie/numero/ano, PDF corrigido). Mantemos so a versao mais
-    # alta por id — a reemissao substitui a original, nao coexiste com ela.
+    # alta por id, a reemissao substitui a original, nao coexiste com ela.
     por_id: dict[str, dict] = {}
     baixa_confianca_por_id: dict[str, bool] = {}
     nome_arquivo_por_id: dict[str, str] = {}

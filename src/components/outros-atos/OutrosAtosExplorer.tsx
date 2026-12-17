@@ -63,7 +63,7 @@ export function OutrosAtosExplorer({ estatisticasIniciais, tiposDisponiveis }: O
   return (
     <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-6 sm:px-6">
       <p className="text-sm text-neutral-600 dark:text-neutral-400">
-        Documentos institucionais que não são portarias — Resoluções do CONSUP, Instruções Normativas, Notas
+        Documentos institucionais que não são portarias: Resoluções do CONSUP, Instruções Normativas, Notas
         Técnicas e afins, publicados junto dos boletins mensais.
       </p>
 

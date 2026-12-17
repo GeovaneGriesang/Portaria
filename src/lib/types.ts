@@ -88,7 +88,7 @@ export const UNIDADES = [
 ] as const;
 
 /**
- * Documentos da subpasta "Outros atos" de cada mês — Resolução do CONSUP,
+ * Documentos da subpasta "Outros atos" de cada mês, Resolução do CONSUP,
  * Instrução Normativa, Nota Técnica etc. Séries de numeração e órgãos
  * emissores próprios, bem mais heterogêneos que portaria: sem servidores,
  * sem vigência/status ativa-expirada, sem unidade fixa.
@@ -101,7 +101,7 @@ export interface OutroAto {
   numero: string;
   ano: number;
   mes: number;
-  /** ISO (yyyy-mm-dd) — data do próprio ato, não "início de vigência" (não há esse conceito aqui). */
+  /** ISO (yyyy-mm-dd), data do próprio ato, não "início de vigência" (não há esse conceito aqui). */
   data: string;
   arquivo: string;
   ementa?: string | null;

@@ -41,6 +41,7 @@ import configparser
 import datetime as dt
 import html
 import io
+import json
 import os
 import re
 import subprocess
@@ -250,6 +251,12 @@ def ingerir(ano: int, py: list[str]) -> None:
     rodar(py + [str(SCRIPTS / "ingest_portarias.py"), str(ano), "--outros-atos"])
 
 
+def registrar_data_atualizacao() -> None:
+    """Data exibida no aviso inicial do site (src/lib/atualizacao.ts)."""
+    conteudo = json.dumps({"data": dt.date.today().isoformat()}, indent=2) + "\n"
+    (ROOT / "data" / "atualizacao.json").write_text(conteudo, encoding="utf-8", newline="\n")
+
+
 def versionar(resultados: list[dict]) -> None:
     meses = ", ".join(f"{MESES_LEGIVEL[r['mes']]}/{r['ano']}" for r in resultados)
     plural = "os boletins" if len(resultados) > 1 else "o boletim"
@@ -258,6 +265,7 @@ def versionar(resultados: list[dict]) -> None:
         f"({r['total'] - r['outros']} portarias + {r['outros']} outros atos)."
         for r in resultados
     )
+    registrar_data_atualizacao()
     rodar(["git", "add", "--", "data"])
     if not rodar(["git", "diff", "--cached", "--name-only", "--", "data"]).saida.strip():  # type: ignore[attr-defined]
         log("Nada mudou em data/; sem commit.")

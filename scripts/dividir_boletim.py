@@ -8,7 +8,7 @@ Uso:
 
 Sem --escrever, roda em modo de validacao: imprime o que seria gerado (sem
 tocar em nada) e, se ja existir uma pasta do mes com dados, compara com o
-indice real ja existente — usado pra validar o script antes de confiar nele
+indice real ja existente, usado pra validar o script antes de confiar nele
 pra gerar dados novos. Ver instrucoes completas no histórico do projeto.
 """
 import argparse
@@ -38,7 +38,7 @@ MESES_NOME_PASTA = {
 
 # ---------------------------------------------------------------------------
 # Deteccao de titulo de ato (aplicada ao texto da pagina ja normalizado: sem
-# acento, maiusculo — assim nao precisamos de uma variante acentuada de cada
+# acento, maiusculo, assim nao precisamos de uma variante acentuada de cada
 # nome de mes/orgao). Ordem importa: padroes mais especificos antes dos
 # genericos (ex.: "PORTARIA IFSUL" tem que bater antes do "PORTARIA" cru).
 # ---------------------------------------------------------------------------
@@ -82,7 +82,7 @@ LINHAS_BOILERPLATE_PREFIXO = [
 # Frases que, por algum motivo de extração do pypdf, às vezes saem
 # duplicadas e coladas sem espaço na mesma linha (ex.: "MINISTÉRIO DA
 # EDUCAÇÃOMINISTÉRIO DA EDUCAÇÃO...INSTITUTO FEDERAL...INSTITUTO
-# FEDERAL...") — um regex ancorado em início/fim de linha não reconhece
+# FEDERAL..."), um regex ancorado em início/fim de linha não reconhece
 # isso como boilerplate e a próxima linha de verdade (o título do ato)
 # deixa de ser "a primeira linha útil". Removendo essas frases como
 # substring (não como linha inteira) resolve tanto o caso normal quanto o
@@ -99,7 +99,7 @@ RE_CAPA = re.compile(r"BOLETIM INTERNO DO IFSUL.{0,5}\d{2}/\d{2}/\d{4}\s*(ATE|A)
 def normalizar_pagina(texto: str) -> str:
     """Acento removido, maiúsculo, e livre do caractere invisível U+200B (e
     de um '+' solto) que o boletim às vezes insere logo antes do título de
-    um ato — sem isso, essa linha "vazia por fora" vira a primeira linha
+    um ato, sem isso, essa linha "vazia por fora" vira a primeira linha
     útil da página e o título de verdade, na linha seguinte, nunca é
     checado."""
     return remover_acentos(texto).upper().replace("​", "")
@@ -116,7 +116,7 @@ def eh_linha_boilerplate(linha: str) -> bool:
 
 def primeira_linha_util(texto_normalizado: str) -> str:
     """O título de um ato é sempre a primeira linha substantiva da página
-    (logo após o cabeçalho/timbre repetido em toda página) — citações a
+    (logo após o cabeçalho/timbre repetido em toda página), citações a
     outras portarias dentro do corpo do texto (ex.: "considerando a
     Portaria IFSul nº 1.945/2014...") NUNCA aparecem aí, só mais adiante no
     parágrafo. Restringir a detecção a essa linha evita falsos positivos
@@ -238,7 +238,7 @@ def normalizar_orgao_para_arquivo(orgao_bruto: str) -> str:
     Best-effort: a capitalização exata usada em arquivos antigos (ex.: a
     diferença entre 'PROPESP' maiúsculo e 'IFSul' com só o F maiúsculo) não
     dá pra reconstruir com confiança a partir do texto já normalizado em
-    maiúsculas — aqui cada palavra vira Capitalizada de forma uniforme, o
+    maiúsculas, aqui cada palavra vira Capitalizada de forma uniforme, o
     que já é suficiente pra separar os arquivos corretamente mesmo que o
     estilo não bata 100% com o de meses anteriores."""
     limpo = orgao_bruto.strip().rstrip(".,").replace("/", " ")
@@ -282,7 +282,7 @@ RE_INICIO_AUTORIDADE = re.compile(r"\bO\s+(PRESIDENTE|REITOR)\b", re.IGNORECASE)
 
 def extrair_descricao_indice(texto_ato: str, eh_outro: bool, limite: int = 260) -> str:
     """Portaria: texto do Art. 1º (mesma âncora de `extrair_ementa`, mas
-    truncamento em ~260 caracteres com reticências — não no último ponto —
+    truncamento em ~260 caracteres com reticências, não no último ponto,
     pra bater com o padrão já usado nos índices existentes). Resolução/
     Instrução Normativa/Nota Técnica: a ementa é o parágrafo entre a data
     do título e "O Presidente"/"O Reitor", já que normalmente não têm
@@ -324,7 +324,7 @@ def escrever_atos(
     nome_boletim: str,
 ) -> list[dict]:
     """Grava um PDF por ato e devolve as linhas do índice (uma por ato, na
-    mesma ordem). Atos sem título reconhecido NÃO são gravados — ficam de
+    mesma ordem). Atos sem título reconhecido NÃO são gravados, ficam de
     fora do índice e são listados à parte pra revisão manual, em vez de
     arriscar um nome de arquivo errado."""
     pasta_outros_atos = pasta_mes / "Outros atos"
@@ -343,7 +343,7 @@ def escrever_atos(
         nome = nome_arquivo_ato(info, ato["data"], pagina_inicial_1based)
 
         # Numero repetido pro mesmo tipo (ja visto em Resolucoes reais,
-        # ex.: 366/2023, 429/2024, 725/2026) — acrescenta _pgNN em vez de
+        # ex.: 366/2023, 429/2024, 725/2026), acrescenta _pgNN em vez de
         # sobrescrever.
         if nome in nomes_usados:
             nomes_usados[nome] += 1
@@ -356,7 +356,7 @@ def escrever_atos(
         destino = subpasta / nome
 
         if destino.exists():
-            print(f"AVISO: {destino} já existe — pulado, não sobrescrito.", file=sys.stderr)
+            print(f"AVISO: {destino} já existe, pulado, não sobrescrito.", file=sys.stderr)
             continue
 
         writer = PdfWriter()
@@ -422,7 +422,7 @@ def main() -> None:
     print(f"Com mais de 1 bloco de assinatura: {len(mais_de_uma_assinatura)}", file=sys.stderr)
 
     if not args.escrever:
-        print("\n(modo validação — nada foi gravado; use --escrever para gerar os arquivos)", file=sys.stderr)
+        print("\n(modo validação, nada foi gravado; use --escrever para gerar os arquivos)", file=sys.stderr)
         return
 
     pasta_mes = PUBLIC_PORTARIAS / str(args.ano) / MESES_NOME_PASTA[args.mes]
@@ -433,7 +433,7 @@ def main() -> None:
     print(f"\nGravados {len(linhas_indice)} PDFs + índice em {pasta_mes}", file=sys.stderr)
     print(f"Conferência: {total_pdfs} PDFs na pasta do mês, {len(linhas_indice)} linhas no índice.", file=sys.stderr)
     if total_pdfs != len(linhas_indice):
-        print("ATENÇÃO: os totais acima não batem — revisar antes de confiar nos dados.", file=sys.stderr)
+        print("ATENÇÃO: os totais acima não batem, revisar antes de confiar nos dados.", file=sys.stderr)
 
 
 if __name__ == "__main__":

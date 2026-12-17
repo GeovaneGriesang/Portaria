@@ -25,11 +25,11 @@ export const FILTROS_INICIAIS: Filtros = {
 };
 
 /**
- * `textos` só é necessário quando `filtros.conteudo` está preenchido — o
+ * `textos` só é necessário quando `filtros.conteudo` está preenchido, o
  * mapa de texto integral é caro de carregar (dezenas de MB) e por isso só é
  * lido pela API quando a busca por conteúdo é de fato usada. `revogadas`
  * (ver `construirNumerosRevogados`) precisa vir calculado sobre TODAS as
- * portarias, não só as já filtradas — passar aqui pro filtro de status.
+ * portarias, não só as já filtradas, passar aqui pro filtro de status.
  */
 export function passaFiltro(
   portaria: Portaria,

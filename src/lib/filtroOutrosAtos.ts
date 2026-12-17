@@ -15,7 +15,7 @@ export const FILTROS_OUTROS_ATOS_INICIAIS: FiltrosOutrosAtos = {
   conteudo: "",
 };
 
-/** `textos` só é necessário quando `filtros.conteudo` está preenchido — ver `passaFiltro` em filtro.ts. */
+/** `textos` só é necessário quando `filtros.conteudo` está preenchido, ver `passaFiltro` em filtro.ts. */
 export function passaFiltroOutroAto(ato: OutroAto, filtros: FiltrosOutrosAtos, textos?: Map<string, string>): boolean {
   if (filtros.tipos.size > 0 && !filtros.tipos.has(ato.tipo)) {
     return false;

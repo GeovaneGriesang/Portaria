@@ -6,7 +6,7 @@ const DATA_DIR = path.join(process.cwd(), "data", "portarias");
 /**
  * Lê todos os `<ano>.texto.json` (id → texto integral do corpo operativo,
  * gerado por `scripts/ingest_portarias.py`) e devolve um único mapa. Só deve
- * ser chamado quando a busca por conteúdo é de fato usada — ao contrário de
+ * ser chamado quando a busca por conteúdo é de fato usada, ao contrário de
  * `getPortarias()`, aqui os arquivos somam dezenas de MB.
  */
 export function getTextosPortarias(dir: string = DATA_DIR): Map<string, string> {

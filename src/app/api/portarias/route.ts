@@ -10,7 +10,7 @@ export interface RespostaBusca {
   pagina: number;
   portarias: ReturnType<typeof getPortarias>;
   estatisticas: ReturnType<typeof calcularEstatisticas>;
-  /** Números das portarias desta página que foram revogadas por outra — ver `construirNumerosRevogados`. */
+  /** Números das portarias desta página que foram revogadas por outra, ver `construirNumerosRevogados`. */
   revogadas: string[];
 }
 

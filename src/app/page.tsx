@@ -1,3 +1,4 @@
+import { getUltimaAtualizacao } from "@/lib/atualizacao";
 import { periodoCobertura } from "@/lib/cobertura";
 import { calcularEstatisticas } from "@/lib/estatisticas";
 import { getPortarias } from "@/lib/portarias";
@@ -9,5 +10,11 @@ export default function HomePage() {
   const estatisticasIniciais = calcularEstatisticas(portarias, construirNumerosRevogados(portarias));
   const periodoInicial = periodoCobertura(portarias);
 
-  return <PortariasExplorer estatisticasIniciais={estatisticasIniciais} periodoInicial={periodoInicial} />;
+  return (
+    <PortariasExplorer
+      estatisticasIniciais={estatisticasIniciais}
+      periodoInicial={periodoInicial}
+      ultimaAtualizacao={getUltimaAtualizacao()}
+    />
+  );
 }

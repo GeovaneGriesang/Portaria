@@ -9,7 +9,7 @@ import { EvolucaoServidor } from "./EvolucaoServidor";
 
 interface ResultsListProps {
   portarias: Portaria[];
-  /** Números ("NNNN/AAAA") das portarias desta página revogadas por outra — ver `construirNumerosRevogados`. */
+  /** Números ("NNNN/AAAA") das portarias desta página revogadas por outra, ver `construirNumerosRevogados`. */
   revogadas: Set<string>;
   selecionadas: Set<string>;
   onToggleSelecionada: (portaria: Portaria) => void;

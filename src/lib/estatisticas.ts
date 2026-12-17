@@ -11,7 +11,7 @@ export interface Estatisticas {
 
 /**
  * Agregados calculados no servidor a partir da lista completa (ou já
- * filtrada) de portarias — o cliente nunca recebe os objetos individuais só
+ * filtrada) de portarias, o cliente nunca recebe os objetos individuais só
  * para contar totais, apenas estes números já prontos. `revogadas` (ver
  * `construirNumerosRevogados`) deve vir calculado sobre TODAS as portarias,
  * mesmo quando `portarias` aqui é só um subconjunto já filtrado.

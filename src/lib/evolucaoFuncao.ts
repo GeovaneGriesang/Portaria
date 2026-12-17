@@ -35,7 +35,7 @@ export interface Sequencia {
 /**
  * Palavras que aparecem na ementa de quase qualquer designação/gratificação
  * (verbos-padrão, conectivos, jargão de abertura de tabela), sem relação com
- * qual função está sendo exercida — ignoradas na comparação de assunto para
+ * qual função está sendo exercida, ignoradas na comparação de assunto para
  * não inflar a sobreposição entre ementas de funções diferentes.
  */
 const PALAVRAS_IGNORADAS_EMENTA = new Set([
@@ -85,7 +85,7 @@ function palavrasSignificativas(ementa: string): Set<string> {
  * curso/campus costuma ser um trecho longo e idêntico entre órgãos bem
  * diferentes do mesmo curso (ex.: "constituir o Colegiado do Curso Superior
  * de Tecnologia..." vs "constituir o Núcleo Docente Estruturante (NDE) do
- * curso...") — sozinha, a contagem de palavras em comum acha esse trecho
+ * curso..."), sozinha, a contagem de palavras em comum acha esse trecho
  * repetido e concluiria (errado) que são o mesmo assunto. Checar o tipo de
  * órgão primeiro evita essa falsa correspondência.
  */
@@ -99,11 +99,11 @@ function tipoDeOrgao(ementa: string): string | undefined {
 /**
  * Duas portarias do mesmo servidor/tipo tratam do mesmo assunto? Primeiro
  * checa o tipo de órgão citado na ementa (colegiado, núcleo docente
- * estruturante, comissão etc.) — tipos diferentes nunca são o mesmo
+ * estruturante, comissão etc.), tipos diferentes nunca são o mesmo
  * assunto, mesmo com outras palavras em comum. Sem esse sinal (ou com o
  * mesmo tipo dos dois lados), cai para a sobreposição de palavras
  * significativas das ementas. Sem ementa em algum dos dois lados não há
- * como comparar — não penaliza nesse caso, para não fragmentar sequências
+ * como comparar, não penaliza nesse caso, para não fragmentar sequências
  * só por falta de dado.
  */
 function mesmoAssunto(ementaA?: string, ementaB?: string): boolean {
@@ -136,7 +136,7 @@ function contarDias(inicioIso: string, fimIso?: string, hoje: Date = new Date())
 }
 
 /**
- * Reúne as portarias de um servidor específico (identidade exata — por
+ * Reúne as portarias de um servidor específico (identidade exata, por
  * SIAPE quando disponível, senão nome normalizado exato; diferente do campo
  * `busca` da listagem geral, que casa por substring) restritas aos tipos
  * relevantes para a linha do tempo de função.
@@ -163,13 +163,13 @@ interface SequenciaBruta {
  * Agrupa portarias (já filtradas para um único servidor) em sequências de
  * exercício contínuo de função. Um servidor ativo costuma ter vários papéis
  * concorrentes/intercalados (ex.: coordena um colegiado E integra um núcleo
- * docente estruturante, com portarias de ambos intercaladas no tempo) — por
+ * docente estruturante, com portarias de ambos intercaladas no tempo), por
  * isso mantém-se uma lista de sequências ainda ABERTAS em paralelo, em vez
  * de uma só: cada portaria de tipo "que define função" entra na sequência
  * aberta cujo último membro tem o mesmo assunto (`mesmoAssunto`, via
  * ementa); se nenhuma bater, abre uma sequência nova. Uma portaria de tipo
  * "que encerra função" fecha a sequência aberta de mesmo assunto (ou, se só
- * houver uma aberta, fecha essa mesmo sem bater a ementa — ambíguo demais
+ * houver uma aberta, fecha essa mesmo sem bater a ementa, ambíguo demais
  * pra travar sem fechar nada) e vira o marcador de encerramento dela (não
  * gera período próprio). Sequências que sobram abertas no fim da lista
  * ficam em andamento.
@@ -230,11 +230,11 @@ function escolherSequenciaParaFechar(abertas: SequenciaBruta[], portariaDeEncerr
 
 /**
  * Linha do tempo da PRÓPRIA portaria (não de um servidor): usa as
- * referências explícitas de revogação (`revoga`, extraídas do texto —
+ * referências explícitas de revogação (`revoga`, extraídas do texto,
  * "Art. 2º Revogar a Portaria nº X, de DATA") pra montar a cadeia de
  * substituições que leva até `numeroAlvo`, tanto pra trás (o que ela
  * revogou) quanto pra frente (o que a revogou depois). Mais confiável que
- * `construirSequencias` pra esse caso — não depende da extração de
+ * `construirSequencias` pra esse caso, não depende da extração de
  * servidor ter dado certo, então funciona mesmo quando ela falha (ex.:
  * tabelas de gestor/fiscal de contrato com nomes malformados).
  */
@@ -281,7 +281,7 @@ function calcularResumoSequencia({ membros, encerradaPor }: SequenciaBruta): Seq
     const proxima = membros[indice + 1];
     // `?? portaria.dataFim` sozinho não basta: no JSON gerado pela ingestão
     // uma portaria sem data de fim tem `dataFim: null` explícito (não
-    // ausente) — `??` não normaliza o ÚLTIMO elo da cadeia, então esse
+    // ausente), `??` não normaliza o ÚLTIMO elo da cadeia, então esse
     // `null` vazaria para `fim` e quebraria `formatarDataBr` no componente
     // (`null.split(...)`). O `?? undefined` final converte esse null.
     const fim = proxima?.dataInicio ?? encerradaPor?.dataInicio ?? portaria.dataFim ?? undefined;

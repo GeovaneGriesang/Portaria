@@ -20,6 +20,7 @@ const TAMANHO_PAGINA_INICIAL: TamanhoPagina = "20";
 interface PortariasExplorerProps {
   estatisticasIniciais: Estatisticas;
   periodoInicial: PeriodoCobertura | null;
+  ultimaAtualizacao: string | null;
 }
 
 interface Resultado {
@@ -30,7 +31,7 @@ interface Resultado {
   revogadas: string[];
 }
 
-export function PortariasExplorer({ estatisticasIniciais, periodoInicial }: PortariasExplorerProps) {
+export function PortariasExplorer({ estatisticasIniciais, periodoInicial, ultimaAtualizacao }: PortariasExplorerProps) {
   const [filtrosAplicados, setFiltrosAplicados] = useState<Filtros>(FILTROS_INICIAIS);
   const [tamanhoPaginaAplicado, setTamanhoPaginaAplicado] = useState<TamanhoPagina>(TAMANHO_PAGINA_INICIAL);
   const [resultado, setResultado] = useState<Resultado | null>(null);
@@ -86,7 +87,7 @@ export function PortariasExplorer({ estatisticasIniciais, periodoInicial }: Port
 
   return (
     <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-6 sm:px-6">
-      <DataNotice periodo={periodoInicial} />
+      <DataNotice periodo={periodoInicial} ultimaAtualizacao={ultimaAtualizacao} />
 
       <DashboardStats estatisticas={resultado?.estatisticas ?? estatisticasIniciais} />
 

@@ -7,7 +7,7 @@ function parseData(iso: string): Date {
 }
 
 export interface OpcoesIsAtiva {
-  /** Números ("NNNN/AAAA") de portarias revogadas por alguma outra — ver `construirNumerosRevogados`. */
+  /** Números ("NNNN/AAAA") de portarias revogadas por alguma outra, ver `construirNumerosRevogados`. */
   revogadas?: Set<string>;
   referencia?: Date;
 }
@@ -15,7 +15,7 @@ export interface OpcoesIsAtiva {
 /**
  * Uma portaria expira tanto por passar da data de fim expressa quanto por
  * ter sido revogada/tornada sem efeito por outra portaria (ainda que dentro
- * do prazo de vigência original) — a revogação prevalece sobre a data.
+ * do prazo de vigência original), a revogação prevalece sobre a data.
  */
 export function isAtiva(portaria: Pick<Portaria, "dataFim" | "numero">, opcoes: OpcoesIsAtiva = {}): boolean {
   const { revogadas, referencia = new Date() } = opcoes;
@@ -26,7 +26,7 @@ export function isAtiva(portaria: Pick<Portaria, "dataFim" | "numero">, opcoes: 
 
 /**
  * Índice reverso: números ("NNNN/AAAA") de portarias citadas como revogadas
- * no texto de alguma outra portaria do conjunto — usado por `isAtiva` para
+ * no texto de alguma outra portaria do conjunto, usado por `isAtiva` para
  * marcar como expirada mesmo sem `dataFim` explícita. Precisa ser calculado
  * sobre TODAS as portarias (não só um subconjunto já filtrado), já que a
  * portaria revogadora pode estar em outro ano/página do que a revogada.
