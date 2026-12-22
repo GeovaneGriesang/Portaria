@@ -34,6 +34,11 @@ Configuracao local (fora do repositorio), em
     telefone = 5551999999999
     apikey = 123456
 
+Para rodar no proprio servidor (sem ssh nem envio de arquivos), usar
+modo = local em [deploy] e definir PORTARIA_IFSUL_HOME com a pasta onde ficam
+config.ini, log e boletins baixados. Nesse modo o script faz um git pull antes
+de comecar e roda os processos pesados com prioridade baixa.
+
 O aviso por WhatsApp usa o CallMeBot (https://www.callmebot.com/blog/free-api-whatsapp-messages/).
 """
 import argparse
@@ -62,7 +67,12 @@ PAGINA_BOLETINS = "https://www.ifsul.edu.br/lnk-servidor-sigepe/item/1650-boleti
 BASE_SITE = "https://www.ifsul.edu.br"
 URL_SITE_PUBLICO = "https://movaci.com.br/portaria"
 
-PASTA_LOCAL = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "PortariaIFSul"
+if os.environ.get("PORTARIA_IFSUL_HOME"):
+    PASTA_LOCAL = Path(os.environ["PORTARIA_IFSUL_HOME"])
+elif os.environ.get("LOCALAPPDATA"):
+    PASTA_LOCAL = Path(os.environ["LOCALAPPDATA"]) / "PortariaIFSul"
+else:
+    PASTA_LOCAL = Path.home() / ".local" / "share" / "PortariaIFSul"
 PASTA_DOWNLOADS = PASTA_LOCAL / "boletins"
 ARQUIVO_LOG = PASTA_LOCAL / "atualizacao.log"
 ARQUIVO_CONFIG = PASTA_LOCAL / "config.ini"
@@ -277,6 +287,16 @@ def versionar(resultados: list[dict]) -> None:
 # ---------------------------------------------------------------------------
 # Deploy incremental: so data/ e as pastas de mes novas
 # ---------------------------------------------------------------------------
+def modo_local(cfg: configparser.ConfigParser) -> bool:
+    return cfg.get("deploy", "modo", fallback="remoto").strip().lower() == "local"
+
+
+def no_destino(cfg: configparser.ConfigParser, comando: str) -> list[str]:
+    """Comando de shell que roda no servidor: via ssh na maquina de
+    desenvolvimento, direto no modo local."""
+    return ["bash", "-c", comando] if modo_local(cfg) else ssh_base(cfg) + [comando]
+
+
 def ssh_base(cfg: configparser.ConfigParser) -> list[str]:
     try:
         host, usuario, chave = (cfg.get("deploy", k) for k in ("host", "usuario", "chave"))
@@ -287,6 +307,7 @@ def ssh_base(cfg: configparser.ConfigParser) -> list[str]:
 
 def publicar(cfg: configparser.ConfigParser, resultados: list[dict]) -> None:
     destino = cfg.get("deploy", "pasta")
+    local = modo_local(cfg)
     buffer = io.BytesIO()
     def permissoes_unix(info: tarfile.TarInfo) -> tarfile.TarInfo:
         # No Windows o tarfile marca pastas sem permissao de escrita.
@@ -295,24 +316,26 @@ def publicar(cfg: configparser.ConfigParser, resultados: list[dict]) -> None:
         info.uname = info.gname = "root"
         return info
 
-    with tarfile.open(fileobj=buffer, mode="w", format=tarfile.PAX_FORMAT) as tar:
-        tar.add(ROOT / "data", arcname="data", filter=permissoes_unix)
-        for r in resultados:
-            tar.add(r["pasta"], arcname=r["pasta"].relative_to(ROOT).as_posix(), filter=permissoes_unix)
-    log(f"Enviando {buffer.tell() / 1_048_576:.1f} MB ao servidor")
-    rodar(ssh_base(cfg) + [f"tar -xf - -C {destino}"], entrada=buffer.getvalue())
+    if not local:
+        with tarfile.open(fileobj=buffer, mode="w", format=tarfile.PAX_FORMAT) as tar:
+            tar.add(ROOT / "data", arcname="data", filter=permissoes_unix)
+            for r in resultados:
+                tar.add(r["pasta"], arcname=r["pasta"].relative_to(ROOT).as_posix(), filter=permissoes_unix)
+        log(f"Enviando {buffer.tell() / 1_048_576:.1f} MB ao servidor")
+        rodar(ssh_base(cfg) + [f"tar -xf - -C {destino}"], entrada=buffer.getvalue())
 
-    rodar(ssh_base(cfg) + [f"cd {destino} && npm install --no-audit --no-fund && npm run build"])
-    rodar(ssh_base(cfg) + ["pm2 restart portaria && pm2 save"])
+    baixa = "nice -n 19 " if local else ""
+    rodar(no_destino(cfg, f"cd {destino} && {baixa}npm install --no-audit --no-fund && {baixa}npm run build"))
+    rodar(no_destino(cfg, "pm2 restart portaria && pm2 save"))
 
     # Enderecos publicos: a distribuicao de portas internas dos outros sites
     # da maquina muda com o tempo, o que o publico ve nao.
     url_portaria = cfg.get("deploy", "url_portaria", fallback="")
     outras_urls = cfg.get("deploy", "urls_vizinhas", fallback="").split()
-    checagem = rodar(ssh_base(cfg) + [
+    checagem = rodar(no_destino(cfg, 
         f"sleep 8; for u in {url_portaria} {' '.join(outras_urls)}; "
         "do echo \"$u $(curl -s -o /dev/null -w '%{http_code}' $u)\"; done"
-    ]).saida  # type: ignore[attr-defined]
+    )).saida  # type: ignore[attr-defined]
     log("Checagem:\n" + checagem.strip())
     codigos = dict(linha.split() for linha in checagem.strip().splitlines() if linha.strip())
     if codigos.get(url_portaria) != "200":
@@ -332,7 +355,8 @@ def main() -> None:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     cfg = carregar_config()
-    py = [sys.executable, "-I"]
+    local = modo_local(cfg)
+    py = ["nice", "-n", "19", sys.executable, "-I"] if local else [sys.executable, "-I"]
     log("=== Verificação de boletins novos ===")
 
     try:
@@ -343,6 +367,9 @@ def main() -> None:
             f"Novos: {', '.join(f'{m:02d}/{a}' for a, m in novos) or 'nenhum'}")
         if not novos or args.verificar:
             return
+
+        if local:
+            rodar(["git", "pull", "--ff-only", "origin", "master"])
 
         if rodar(["git", "status", "--porcelain", "--", "data"]).saida.strip():  # type: ignore[attr-defined]
             raise FalhaAtualizacao("há alterações não versionadas em data/; resolva antes de automatizar")
