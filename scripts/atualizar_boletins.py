@@ -76,6 +76,7 @@ else:
 PASTA_DOWNLOADS = PASTA_LOCAL / "boletins"
 ARQUIVO_LOG = PASTA_LOCAL / "atualizacao.log"
 ARQUIVO_CONFIG = PASTA_LOCAL / "config.ini"
+ARQUIVO_PUBLICADO = PASTA_LOCAL / "dados_publicados.txt"
 
 MESES = ["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho",
          "agosto", "setembro", "outubro", "novembro", "dezembro"]
@@ -345,6 +346,31 @@ def publicar(cfg: configparser.ConfigParser, resultados: list[dict]) -> None:
         raise FalhaAtualizacao(f"outro site da máquina respondeu erro depois do deploy: {outros_fora}")
 
 
+def hash_dados() -> str:
+    return rodar(["git", "rev-parse", "HEAD:data"]).saida.strip()  # type: ignore[attr-defined]
+
+
+def recuperar_pendencias(cfg: configparser.ConfigParser) -> None:
+    """Modo local: termina o que uma execucao anterior deixou pela metade
+    (commit sem push, ou dados novos que nao chegaram a ser publicados).
+    Sem isso, uma falha no meio do ciclo deixaria os PDFs gravados, a proxima
+    verificacao veria "nada novo" e o site ficaria desatualizado."""
+    if rodar(["git", "status", "--porcelain", "--", "data"]).saida.strip():  # type: ignore[attr-defined]
+        raise FalhaAtualizacao("há alterações em data/ que não foram versionadas (execução anterior interrompida); precisa de revisão manual")
+    rodar(["git", "fetch", "origin", "master"])
+    if int(rodar(["git", "rev-list", "--count", "origin/master..HEAD"]).saida.strip()):  # type: ignore[attr-defined]
+        log("Há commits locais sem push; enviando.")
+        rodar(["git", "push", "origin", "HEAD"])
+    atual = hash_dados()
+    if not ARQUIVO_PUBLICADO.exists():
+        ARQUIVO_PUBLICADO.write_text(atual + "\n", encoding="utf-8")
+    elif ARQUIVO_PUBLICADO.read_text(encoding="utf-8").strip() != atual:
+        log("Os dados versionados diferem dos publicados no site; refazendo a publicação.")
+        publicar(cfg, [])
+        ARQUIVO_PUBLICADO.write_text(atual + "\n", encoding="utf-8")
+        avisar(cfg, f"Portarias IFSul: retomei uma publicação que tinha ficado pela metade. Site atualizado. {URL_SITE_PUBLICO}")
+
+
 # ---------------------------------------------------------------------------
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -360,6 +386,8 @@ def main() -> None:
     log("=== Verificação de boletins novos ===")
 
     try:
+        if local and not args.verificar:
+            recuperar_pendencias(cfg)
         publicados = listar_boletins_publicados()
         ultimo = ultimo_mes_existente()
         novos = sorted(k for k in publicados if k > ultimo)
@@ -386,6 +414,8 @@ def main() -> None:
 
         versionar(resultados)
         publicar(cfg, resultados)
+        if local:
+            ARQUIVO_PUBLICADO.write_text(hash_dados() + "\n", encoding="utf-8")
 
         resumo = "; ".join(
             f"{MESES_LEGIVEL[r['mes']]}/{r['ano']}: {r['total'] - r['outros']} portarias e {r['outros']} outros atos"
